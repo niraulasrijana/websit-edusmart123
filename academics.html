@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academics | EduSmart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo-box">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+
+        </div>
+
+
+        <!-- ADMIN PROFILE -->
+        <div class="admin-box">
+
+            <div class="admin-avatar">
+                AU
+            </div>
+
+            <div>
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <!-- ACTIVE PAGE -->
+            <a href="academics.html" class="active">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Management</span>
+            </a>
+            
+            <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+        <div class="sidebar-bottom">
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search classes, subjects...">
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="notification-btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        AU
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin User</strong>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+
+                    <h1>Academic Management</h1>
+
+                    <p>
+                        Manage classes, attendance, examinations and academic sessions.
+                    </p>
+
+                </div>
+
+
+                <button class="primary-btn" id="addScheduleBtn">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Schedule
+
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <!-- CARD 1 -->
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-chalkboard"></i>
+                    </div>
+
+                    <div>
+                        <span>Today's Classes</span>
+
+                        <h2>32</h2>
+
+                        <small>Scheduled today</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Attendance</span>
+
+                        <h2>91.4%</h2>
+
+                        <small>Today's average</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+
+                    <div>
+                        <span>Upcoming Exams</span>
+
+                        <h2>8</h2>
+
+                        <small>This month</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 4 -->
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-calendar"></i>
+                    </div>
+
+                    <div>
+                        <span>Academic Session</span>
+
+                        <h2>2026-27</h2>
+
+                        <small>Current session</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACADEMIC CARD -->
+            <div class="academic-card">
+
+                <!-- TABS -->
+                <div class="tabs">
+
+                    <button
+                        class="tab active"
+                        data-tab="timetable">
+
+                        <i class="fa-solid fa-table"></i>
+
+                        Timetable
+
+                    </button>
+
+
+                    <button
+                        class="tab"
+                        data-tab="attendance">
+
+                        <i class="fa-solid fa-user-check"></i>
+
+                        Attendance
+
+                    </button>
+
+
+                    <button
+                        class="tab"
+                        data-tab="examinations">
+
+                        <i class="fa-solid fa-file-pen"></i>
+
+                        Examinations
+
+                    </button>
+
+
+                    <button
+                        class="tab"
+                        data-tab="sessions">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        Sessions
+
+                    </button>
+
+                </div>
+
+
+                <!-- TIMETABLE  -->
+
+                <div
+                    class="tab-content active"
+                    id="timetable">
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <h2>Today's Timetable</h2>
+
+                            <p>
+                                View scheduled classes and faculty assignments.
+                            </p>
+
+                        </div>
+
+
+                        <select id="dayFilter">
+
+                            <option value="all">
+                                All Classes
+                            </option>
+
+                            <option value="morning">
+                                Morning
+                            </option>
+
+                            <option value="afternoon">
+                                Afternoon
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table id="scheduleTable">
+
+                            <thead>
+
+                            <tr>
+
+                                <th>Time</th>
+                                <th>Subject</th>
+                                <th>Teacher</th>
+                                <th>Batch</th>
+                                <th>Room</th>
+                                <th>Status</th>
+
+                            </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                            <tr data-time="morning">
+
+                                <td>
+                                    <strong>08:00 - 09:00</strong>
+                                </td>
+
+                                <td>
+                                    Mathematics
+                                </td>
+
+                                <td>
+                                    Rajesh Sharma
+                                </td>
+
+                                <td>
+                                    Batch A
+                                </td>
+
+                                <td>
+                                    Room 101
+                                </td>
+
+                                <td>
+                                    <span class="status completed">
+                                        Completed
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-time="morning">
+
+                                <td>
+                                    <strong>09:15 - 10:15</strong>
+                                </td>
+
+                                <td>
+                                    Physics
+                                </td>
+
+                                <td>
+                                    Anita Patel
+                                </td>
+
+                                <td>
+                                    Batch B
+                                </td>
+
+                                <td>
+                                    Room 203
+                                </td>
+
+                                <td>
+                                    <span class="status ongoing">
+                                        Ongoing
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-time="morning">
+
+                                <td>
+                                    <strong>10:30 - 11:30</strong>
+                                </td>
+
+                                <td>
+                                    Chemistry
+                                </td>
+
+                                <td>
+                                    Vikas Kumar
+                                </td>
+
+                                <td>
+                                    Batch A
+                                </td>
+
+                                <td>
+                                    Room 102
+                                </td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-time="afternoon">
+
+                                <td>
+                                    <strong>01:00 - 02:00</strong>
+                                </td>
+
+                                <td>
+                                    Biology
+                                </td>
+
+                                <td>
+                                    Priya Singh
+                                </td>
+
+                                <td>
+                                    Batch C
+                                </td>
+
+                                <td>
+                                    Room 105
+                                </td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-time="afternoon">
+
+                                <td>
+                                    <strong>02:15 - 03:15</strong>
+                                </td>
+
+                                <td>
+                                    English
+                                </td>
+
+                                <td>
+                                    Neha Mehta
+                                </td>
+
+                                <td>
+                                    Batch B
+                                </td>
+
+                                <td>
+                                    Room 201
+                                </td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ATTENDANCE  -->
+
+                <div
+                    class="tab-content"
+                    id="attendance">
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <h2>Attendance Overview</h2>
+
+                            <p>
+                                Monitor today's attendance across batches.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            class="secondary-btn"
+                            onclick="exportAttendance()">
+
+                            <i class="fa-solid fa-download"></i>
+
+                            Export
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="attendance-grid">
+
+                        <div class="attendance-card">
+
+                            <div class="attendance-top">
+
+                                <div>
+
+                                    <h3>Batch A</h3>
+
+                                    <span>
+                                        Mathematics
+                                    </span>
+
+                                </div>
+
+                                <strong>94%</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div style="width:94%"></div>
+
+                            </div>
+
+
+                            <p>
+                                47 Present / 50 Students
+                            </p>
+
+                        </div>
+
+
+                        <div class="attendance-card">
+
+                            <div class="attendance-top">
+
+                                <div>
+
+                                    <h3>Batch B</h3>
+
+                                    <span>
+                                        Physics
+                                    </span>
+
+                                </div>
+
+                                <strong>90%</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div style="width:90%"></div>
+
+                            </div>
+
+
+                            <p>
+                                45 Present / 50 Students
+                            </p>
+
+                        </div>
+
+
+                        <div class="attendance-card">
+
+                            <div class="attendance-top">
+
+                                <div>
+
+                                    <h3>Batch C</h3>
+
+                                    <span>
+                                        Biology
+                                    </span>
+
+                                </div>
+
+                                <strong>91%</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div style="width:91%"></div>
+
+                            </div>
+
+
+                            <p>
+                                41 Present / 45 Students
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!--  EXAMINATIONS -->
+
+                <div
+                    class="tab-content"
+                    id="examinations">
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <h2>Upcoming Examinations</h2>
+
+                            <p>
+                                Manage upcoming tests and examinations.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            class="primary-btn"
+                            onclick="addExam()">
+
+                            <i class="fa-solid fa-plus"></i>
+
+                            Add Exam
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="exam-grid">
+
+                        <div class="exam-card">
+
+                            <div class="exam-date">
+
+                                <strong>15</strong>
+
+                                <span>DEC</span>
+
+                            </div>
+
+
+                            <div class="exam-info">
+
+                                <h3>
+                                    Mathematics Mid Term
+                                </h3>
+
+                                <p>
+                                    Batch A · Room 101
+                                </p>
+
+                                <span>
+                                    09:00 AM - 11:00 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="exam-card">
+
+                            <div class="exam-date">
+
+                                <strong>18</strong>
+
+                                <span>DEC</span>
+
+                            </div>
+
+
+                            <div class="exam-info">
+
+                                <h3>
+                                    Physics Assessment
+                                </h3>
+
+                                <p>
+                                    Batch B · Room 203
+                                </p>
+
+                                <span>
+                                    10:00 AM - 12:00 PM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="exam-card">
+
+                            <div class="exam-date">
+
+                                <strong>21</strong>
+
+                                <span>DEC</span>
+
+                            </div>
+
+
+                            <div class="exam-info">
+
+                                <h3>
+                                    Chemistry Test
+                                </h3>
+
+                                <p>
+                                    Batch A · Room 102
+                                </p>
+
+                                <span>
+                                    09:30 AM - 11:00 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!--  SESSIONS -->
+
+                <div
+                    class="tab-content"
+                    id="sessions">
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <h2>Academic Sessions</h2>
+
+                            <p>
+                                Manage institute academic years.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            class="secondary-btn"
+                            onclick="addSession()">
+
+                            <i class="fa-solid fa-plus"></i>
+
+                            Add Session
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="session-table">
+
+                        <table>
+
+                            <thead>
+
+                            <tr>
+
+                                <th>Session</th>
+                                <th>Start Date</th>
+                                <th>End Date</th>
+                                <th>Students</th>
+                                <th>Status</th>
+                                <th>Action</th>
+
+                            </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                            <tr>
+
+                                <td>
+                                    <strong>2026-27</strong>
+                                </td>
+
+                                <td>
+                                    01 Apr 2026
+                                </td>
+
+                                <td>
+                                    31 Mar 2027
+                                </td>
+
+                                <td>
+                                    1,248
+                                </td>
+
+                                <td>
+                                    <span class="session-active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        class="action-btn"
+                                        onclick="editSession('2026-27')">
+
+                                        <i class="fa-regular fa-pen-to-square"></i>
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    <strong>2025-26</strong>
+                                </td>
+
+                                <td>
+                                    01 Apr 2025
+                                </td>
+
+                                <td>
+                                    31 Mar 2026
+                                </td>
+
+                                <td>
+                                    1,105
+                                </td>
+
+                                <td>
+                                    <span class="session-closed">
+                                        Completed
+                                    </span>
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        class="action-btn"
+                                        onclick="editSession('2025-26')">
+
+                                        <i class="fa-regular fa-eye"></i>
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!--  ADD SCHEDULE MODAL -->
+
+<div class="modal" id="scheduleModal">
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+
+            <div>
+
+                <h2>Add Class Schedule</h2>
+
+                <p>
+                    Create a new academic class schedule.
+                </p>
+
+            </div>
+
+
+            <button id="closeModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <form id="scheduleForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Enter subject"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Teacher</label>
+
+                    <input
+                        type="text"
+                        id="teacher"
+                        placeholder="Enter teacher"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Batch</label>
+
+                    <select id="batch">
+
+                        <option>Batch A</option>
+                        <option>Batch B</option>
+                        <option>Batch C</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Room</label>
+
+                    <input
+                        type="text"
+                        id="room"
+                        placeholder="Room number"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="cancel-btn"
+                    id="cancelModal">
+
+                    Cancel
+
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="primary-btn">
+
+                    Add Schedule
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

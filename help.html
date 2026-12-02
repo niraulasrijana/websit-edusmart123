@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Help & Support | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="admin-profile">
+            <div class="avatar">AU</div>
+
+            <div>
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <a href="dashboard.html">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fas fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fas fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fas fa-users"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fas fa-user-cog"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fas fa-chart-bar"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fas fa-wallet"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fas fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <p class="menu-title">SYSTEM</p>
+
+            <a href="settings.html">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <div class="logout">
+            <a href="#" id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Logout</span>
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+
+                <input type="text"
+                    id="helpSearch"
+                    placeholder="Search help...">
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn"
+                    id="notificationBtn">
+
+                    <i class="fas fa-bell"></i>
+                    <span>3</span>
+
+                </button>
+
+                <div class="top-profile">
+
+                    <div class="avatar">AU</div>
+
+                    <div>
+                        <strong>Admin User</strong>
+                        <small>Administrator</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <div class="page-header">
+
+                <div>
+                    <h1>Help & Support</h1>
+
+                    <p>
+                        Find answers and get support for EduSmart.
+                    </p>
+                </div>
+
+                <button class="support-btn"
+                    id="contactSupportBtn">
+
+                    <i class="fas fa-headset"></i>
+                    Contact Support
+
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH HELP -->
+            <div class="help-search-card">
+
+                <div class="help-icon">
+                    <i class="fas fa-question"></i>
+                </div>
+
+                <div class="help-search-content">
+
+                    <h2>How can we help you?</h2>
+
+                    <p>
+                        Search our help center for answers to common questions.
+                    </p>
+
+                    <div class="large-search">
+
+                        <i class="fas fa-search"></i>
+
+                        <input type="text"
+                            id="articleSearch"
+                            placeholder="Search articles, guides and FAQs...">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUPPORT CARDS -->
+            <div class="support-grid">
+
+                <div class="support-card">
+
+                    <div class="support-card-icon blue">
+                        <i class="fas fa-book"></i>
+                    </div>
+
+                    <div>
+                        <h3>Documentation</h3>
+
+                        <p>
+                            Learn how to use EduSmart features and tools.
+                        </p>
+
+                        <button class="link-btn"
+                            data-message="Documentation">
+                            View Documentation
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="support-card">
+
+                    <div class="support-card-icon green">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+
+                    <div>
+                        <h3>Video Tutorials</h3>
+
+                        <p>
+                            Watch step-by-step tutorials to get started.
+                        </p>
+
+                        <button class="link-btn"
+                            data-message="Video Tutorials">
+                            Watch Tutorials
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="support-card">
+
+                    <div class="support-card-icon orange">
+                        <i class="fas fa-comments"></i>
+                    </div>
+
+                    <div>
+                        <h3>Contact Support</h3>
+
+                        <p>
+                            Get help from our support team.
+                        </p>
+
+                        <button class="link-btn"
+                            id="cardContactSupport">
+                            Contact Team
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ -->
+            <div class="content-card">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Frequently Asked Questions</h2>
+
+                        <p>
+                            Quick answers to common questions.
+                        </p>
+                    </div>
+
+                    <i class="fas fa-question-circle"></i>
+
+                </div>
+
+
+                <div class="faq-list">
+
+                    <div class="faq-item">
+
+                        <button class="faq-question">
+
+                            <span>
+                                How do I add a new student?
+                            </span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+                            Go to the Students section from the sidebar,
+                            click Add Student, enter the required details
+                            and save the student record.
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question">
+
+                            <span>
+                                How can I create a new batch?
+                            </span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+                            Open the Batches page, click Create Batch,
+                            enter the batch information and save it.
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question">
+
+                            <span>
+                                How can I collect student fees?
+                            </span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+                            Open Fees & Payments, select Collect Fee,
+                            choose the student and enter the payment details.
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question">
+
+                            <span>
+                                How can I change my account password?
+                            </span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+                            Go to Settings and open the Security section.
+                            From there you can change your password.
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question">
+
+                            <span>
+                                How do I manage notifications?
+                            </span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+                            Open Notifications from the sidebar to view,
+                            filter and manage your institute notifications.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT -->
+            <div class="contact-grid">
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h3>Email Support</h3>
+
+                        <p>
+                            Get assistance through email.
+                        </p>
+
+                        <strong>
+                            support@edusmart.com
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <h3>Phone Support</h3>
+
+                        <p>
+                            Talk to our support team.
+                        </p>
+
+                        <strong>
+                            +91 1800-123-4567
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <h3>Support Hours</h3>
+
+                        <p>
+                            Monday - Saturday
+                        </p>
+
+                        <strong>
+                            9:00 AM - 6:00 PM
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- SUPPORT MODAL -->
+<div class="modal" id="supportModal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <div>
+                <h2>Contact Support</h2>
+
+                <p>
+                    Send your question to our support team.
+                </p>
+            </div>
+
+            <button id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+
+        </div>
+
+
+        <form id="supportForm">
+
+            <div class="form-group">
+
+                <label>Subject</label>
+
+                <input type="text"
+                    id="supportSubject"
+                    placeholder="Enter your subject"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Message</label>
+
+                <textarea
+                    id="supportMessage"
+                    rows="5"
+                    placeholder="Describe your issue..."
+                    required></textarea>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button type="button"
+                    class="cancel-btn"
+                    id="cancelBtn">
+                    Cancel
+                </button>
+
+                <button type="submit"
+                    class="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Send Request
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

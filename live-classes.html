@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Classes | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-grid-2"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-school"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="attendance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-pen"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="exams.html">
+                <i class="fa-solid fa-file-circle-check"></i>
+                <span>Exams & Results</span>
+            </a>
+
+            <a href="live-classes.html" class="active">
+                <i class="fa-solid fa-video"></i>
+                <span>Live Classes</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text"
+                       id="globalSearch"
+                       placeholder="Search classes, courses...">
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="admin-profile">
+                    <div class="admin-avatar">AU</div>
+
+                    <div class="admin-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Live Classes</h1>
+                    <p>Manage and monitor your online live classes.</p>
+                </div>
+
+                <button class="primary-btn" id="createClassBtn">
+                    <i class="fa-solid fa-plus"></i>
+                    Create Live Class
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Classes</span>
+                        <h2>48</h2>
+                        <small>All scheduled classes</small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-play"></i>
+                    </div>
+
+                    <div>
+                        <span>Live Now</span>
+                        <h2>3</h2>
+                        <small>Classes currently live</small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <span>Upcoming</span>
+                        <h2>12</h2>
+                        <small>Scheduled classes</small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Students</span>
+                        <h2>1,842</h2>
+                        <small>Enrolled students</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- LIVE NOW -->
+            <div class="section-title">
+                <div>
+                    <h2>Live Now</h2>
+                    <p>Classes currently in progress</p>
+                </div>
+            </div>
+
+
+            <div class="live-grid">
+
+                <div class="live-card">
+
+                    <div class="live-card-top">
+                        <span class="live-badge">
+                            <span></span>
+                            LIVE
+                        </span>
+
+                        <span class="duration">
+                            42 min
+                        </span>
+                    </div>
+
+                    <div class="class-icon blue-bg">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+
+                    <h3>JEE Mathematics</h3>
+
+                    <p class="teacher">
+                        <i class="fa-solid fa-user"></i>
+                        Rahul Sharma
+                    </p>
+
+                    <div class="class-info">
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            126 students
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            10:00 AM
+                        </span>
+                    </div>
+
+                    <button class="join-btn"
+                            onclick="joinClass('JEE Mathematics')">
+                        <i class="fa-solid fa-video"></i>
+                        Join Class
+                    </button>
+
+                </div>
+
+
+                <div class="live-card">
+
+                    <div class="live-card-top">
+                        <span class="live-badge">
+                            <span></span>
+                            LIVE
+                        </span>
+
+                        <span class="duration">
+                            28 min
+                        </span>
+                    </div>
+
+                    <div class="class-icon green-bg">
+                        <i class="fa-solid fa-dna"></i>
+                    </div>
+
+                    <h3>NEET Biology</h3>
+
+                    <p class="teacher">
+                        <i class="fa-solid fa-user"></i>
+                        Ananya Patel
+                    </p>
+
+                    <div class="class-info">
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            158 students
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            11:00 AM
+                        </span>
+                    </div>
+
+                    <button class="join-btn"
+                            onclick="joinClass('NEET Biology')">
+                        <i class="fa-solid fa-video"></i>
+                        Join Class
+                    </button>
+
+                </div>
+
+
+                <div class="live-card">
+
+                    <div class="live-card-top">
+                        <span class="live-badge">
+                            <span></span>
+                            LIVE
+                        </span>
+
+                        <span class="duration">
+                            15 min
+                        </span>
+                    </div>
+
+                    <div class="class-icon orange-bg">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+
+                    <h3>UPSC Polity</h3>
+
+                    <p class="teacher">
+                        <i class="fa-solid fa-user"></i>
+                        Vikash Kumar
+                    </p>
+
+                    <div class="class-info">
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            94 students
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            12:00 PM
+                        </span>
+                    </div>
+
+                    <button class="join-btn"
+                            onclick="joinClass('UPSC Polity')">
+                        <i class="fa-solid fa-video"></i>
+                        Join Class
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- UPCOMING CLASSES -->
+            <div class="section-title upcoming-title">
+
+                <div>
+                    <h2>Upcoming Classes</h2>
+                    <p>Next scheduled live sessions</p>
+                </div>
+
+                <select id="dayFilter">
+                    <option value="all">All Days</option>
+                    <option value="today">Today</option>
+                    <option value="tomorrow">Tomorrow</option>
+                </select>
+
+            </div>
+
+
+            <div class="table-card">
+
+                <div class="table-wrapper">
+
+                    <table id="classesTable">
+
+                        <thead>
+                            <tr>
+                                <th>Class</th>
+                                <th>Teacher</th>
+                                <th>Course</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Students</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr data-day="today">
+                                <td>
+                                    <div class="class-name">
+                                        <div class="small-icon blue-bg">
+                                            <i class="fa-solid fa-calculator"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Physics - Mechanics</strong>
+                                            <small>Class #LC-001</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Priya Mehta</td>
+                                <td>JEE Preparation</td>
+                                <td>29 Nov 2026</td>
+                                <td>2:00 PM</td>
+                                <td>142</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                            onclick="viewClass('Physics - Mechanics')">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-day="today">
+                                <td>
+                                    <div class="class-name">
+
+                                        <div class="small-icon green-bg">
+                                            <i class="fa-solid fa-flask"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Chemistry - Organic</strong>
+                                            <small>Class #LC-002</small>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>Amit Mishra</td>
+                                <td>NEET Preparation</td>
+                                <td>29 Nov 2026</td>
+                                <td>4:00 PM</td>
+                                <td>116</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                            onclick="viewClass('Chemistry - Organic')">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-day="tomorrow">
+                                <td>
+                                    <div class="class-name">
+
+                                        <div class="small-icon purple-bg">
+                                            <i class="fa-solid fa-chart-line"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Quantitative Aptitude</strong>
+                                            <small>Class #LC-003</small>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>Rahul Sharma</td>
+                                <td>Banking</td>
+                                <td>30 Nov 2026</td>
+                                <td>10:00 AM</td>
+                                <td>89</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                            onclick="viewClass('Quantitative Aptitude')">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-day="tomorrow">
+                                <td>
+                                    <div class="class-name">
+
+                                        <div class="small-icon orange-bg">
+                                            <i class="fa-solid fa-book-open"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Indian History</strong>
+                                            <small>Class #LC-004</small>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>Vikash Kumar</td>
+                                <td>UPSC Foundation</td>
+                                <td>30 Nov 2026</td>
+                                <td>1:00 PM</td>
+                                <td>103</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                            onclick="viewClass('Indian History')">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- RECORDINGS -->
+            <div class="bottom-grid">
+
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Recent Recordings</h2>
+                            <p>Latest recorded classes</p>
+                        </div>
+
+                        <button class="text-btn"
+                                onclick="showRecordings()">
+                            View All
+                        </button>
+                    </div>
+
+
+                    <div class="recording">
+
+                        <div class="recording-icon">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+
+                        <div class="recording-info">
+                            <strong>JEE Mathematics - Algebra</strong>
+                            <span>Rahul Sharma • 58 min</span>
+                        </div>
+
+                        <button class="play-btn"
+                                onclick="playRecording('JEE Mathematics - Algebra')">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="recording">
+
+                        <div class="recording-icon">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+
+                        <div class="recording-info">
+                            <strong>NEET Biology - Genetics</strong>
+                            <span>Ananya Patel • 64 min</span>
+                        </div>
+
+                        <button class="play-btn"
+                                onclick="playRecording('NEET Biology - Genetics')">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="recording">
+
+                        <div class="recording-icon">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+
+                        <div class="recording-info">
+                            <strong>UPSC Polity - Constitution</strong>
+                            <span>Vikash Kumar • 51 min</span>
+                        </div>
+
+                        <button class="play-btn"
+                                onclick="playRecording('UPSC Polity - Constitution')">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTIONS -->
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>Manage live classes</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <button onclick="createClass()">
+                            <i class="fa-solid fa-plus"></i>
+                            <span>Create New Class</span>
+                        </button>
+
+                        <button onclick="scheduleClass()">
+                            <i class="fa-solid fa-calendar-plus"></i>
+                            <span>Schedule Class</span>
+                        </button>
+
+                        <button onclick="viewAttendance()">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Class Attendance</span>
+                        </button>
+
+                        <button onclick="showRecordings()">
+                            <i class="fa-solid fa-video"></i>
+                            <span>Class Recordings</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CREATE CLASS MODAL -->
+<div class="modal-overlay" id="classModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+
+            <div>
+                <h2>Create Live Class</h2>
+                <p>Schedule a new online class.</p>
+            </div>
+
+            <button class="close-btn" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="classForm">
+
+            <div class="form-grid">
+
+                <div class="form-group full">
+                    <label>Class Name</label>
+                    <input type="text"
+                           id="className"
+                           placeholder="Enter class name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label>Course</label>
+
+                    <select id="course" required>
+                        <option value="">Select Course</option>
+                        <option>JEE Preparation</option>
+                        <option>NEET Preparation</option>
+                        <option>UPSC Foundation</option>
+                        <option>Banking</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Teacher</label>
+
+                    <select id="teacher" required>
+                        <option value="">Select Teacher</option>
+                        <option>Rahul Sharma</option>
+                        <option>Ananya Patel</option>
+                        <option>Vikash Kumar</option>
+                        <option>Priya Mehta</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Date</label>
+
+                    <input type="date"
+                           id="classDate"
+                           required>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Time</label>
+
+                    <input type="time"
+                           id="classTime"
+                           required>
+                </div>
+
+
+                <div class="form-group full">
+                    <label>Meeting Link</label>
+
+                    <input type="url"
+                           id="meetingLink"
+                           placeholder="https://meet.google.com/..."
+                           required>
+                </div>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button type="button"
+                        class="cancel-btn"
+                        id="cancelModal">
+                    Cancel
+                </button>
+
+                <button type="submit"
+                        class="primary-btn">
+                    Create Class
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Batches | EduSmart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo-area">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="admin-box">
+            <div class="admin-avatar">AU</div>
+
+            <div>
+                <strong>Admin User</strong>
+                <small>Administrator</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html" class="active">
+                <i class="fa-solid fa-users"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Management</span>
+            </a>
+            <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="mobile-menu" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                    id="searchBatch"
+                    placeholder="Search batches...">
+            </div>
+
+            <div class="top-right">
+
+                <button class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>3</span>
+                </button>
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        AU
+                    </div>
+
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <small>Administrator</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Batch Management</h1>
+
+                    <p>
+                        Manage batches, students, teachers and schedules.
+                    </p>
+                </div>
+
+                <button class="add-btn" id="addBatchBtn">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Batch
+                </button>
+
+            </div>
+
+
+            <!-- STAT CARDS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Batches</span>
+                        <h2>48</h2>
+                        <small>All batches</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Active Batches</span>
+                        <h2>42</h2>
+                        <small>Currently running</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Students</span>
+                        <h2>1,248</h2>
+                        <small>Enrolled students</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+
+                    <div>
+                        <span>Teachers Assigned</span>
+                        <h2>86</h2>
+                        <small>Faculty members</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BATCH CARD -->
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h2>All Batches</h2>
+
+                        <p>
+                            Manage institute batches
+                        </p>
+                    </div>
+
+
+                    <div class="filters">
+
+                        <select id="courseFilter">
+
+                            <option value="all">
+                                All Courses
+                            </option>
+
+                            <option value="Mathematics">
+                                Mathematics
+                            </option>
+
+                            <option value="Physics">
+                                Physics
+                            </option>
+
+                            <option value="Chemistry">
+                                Chemistry
+                            </option>
+
+                            <option value="Commerce">
+                                Commerce
+                            </option>
+
+                        </select>
+
+
+                        <select id="statusFilter">
+
+                            <option value="all">
+                                All Status
+                            </option>
+
+                            <option value="Active">
+                                Active
+                            </option>
+
+                            <option value="Upcoming">
+                                Upcoming
+                            </option>
+
+                            <option value="Completed">
+                                Completed
+                            </option>
+
+                        </select>
+
+
+                        <button class="export-btn" id="exportBtn">
+                            <i class="fa-solid fa-download"></i>
+                            Export
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-wrapper">
+
+                    <table id="batchTable">
+
+                        <thead>
+
+                        <tr>
+
+                            <th>
+                                <input type="checkbox"
+                                    id="selectAll">
+                            </th>
+
+                            <th>Batch</th>
+                            <th>Course</th>
+                            <th>Teacher</th>
+                            <th>Schedule</th>
+                            <th>Students</th>
+                            <th>Room</th>
+                            <th>Status</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                        <!-- ROW 1 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>MAT-A01</strong>
+                                        <small>Morning Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Mathematics</td>
+
+                            <td>Rajesh Sharma</td>
+
+                            <td>
+                                <span class="schedule">
+                                    08:00 AM - 10:00 AM
+                                </span>
+                                <small class="days">
+                                    Mon - Fri
+                                </small>
+                            </td>
+
+                            <td>42 / 50</td>
+
+                            <td>Room 101</td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW 2 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>PHY-B01</strong>
+                                        <small>Morning Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Physics</td>
+
+                            <td>Anita Patel</td>
+
+                            <td>
+                                <span class="schedule">
+                                    10:30 AM - 12:30 PM
+                                </span>
+                                <small class="days">
+                                    Mon - Fri
+                                </small>
+                            </td>
+
+                            <td>38 / 45</td>
+
+                            <td>Room 203</td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW 3 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>CHE-C01</strong>
+                                        <small>Evening Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Chemistry</td>
+
+                            <td>Vikas Kumar</td>
+
+                            <td>
+                                <span class="schedule">
+                                    04:00 PM - 06:00 PM
+                                </span>
+                                <small class="days">
+                                    Mon - Sat
+                                </small>
+                            </td>
+
+                            <td>35 / 40</td>
+
+                            <td>Room 105</td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW 4 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>COM-D01</strong>
+                                        <small>Afternoon Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Commerce</td>
+
+                            <td>Priya Singh</td>
+
+                            <td>
+                                <span class="schedule">
+                                    01:00 PM - 03:00 PM
+                                </span>
+                                <small class="days">
+                                    Mon - Fri
+                                </small>
+                            </td>
+
+                            <td>31 / 40</td>
+
+                            <td>Room 204</td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW 5 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>MAT-E02</strong>
+                                        <small>Evening Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Mathematics</td>
+
+                            <td>Rajesh Sharma</td>
+
+                            <td>
+                                <span class="schedule">
+                                    06:30 PM - 08:30 PM
+                                </span>
+                                <small class="days">
+                                    Mon - Sat
+                                </small>
+                            </td>
+
+                            <td>45 / 50</td>
+
+                            <td>Room 102</td>
+
+                            <td>
+                                <span class="status upcoming">
+                                    Upcoming
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW 6 -->
+                        <tr>
+
+                            <td>
+                                <input type="checkbox"
+                                    class="batch-check">
+                            </td>
+
+                            <td>
+
+                                <div class="batch-name">
+
+                                    <div class="batch-icon">
+                                        <i class="fa-solid fa-users"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>PHY-F01</strong>
+                                        <small>Weekend Batch</small>
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>Physics</td>
+
+                            <td>Neha Mehta</td>
+
+                            <td>
+                                <span class="schedule">
+                                    09:00 AM - 12:00 PM
+                                </span>
+                                <small class="days">
+                                    Sat - Sun
+                                </small>
+                            </td>
+
+                            <td>28 / 35</td>
+
+                            <td>Room 202</td>
+
+                            <td>
+                                <span class="status completed">
+                                    Completed
+                                </span>
+                            </td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- PAGINATION -->
+                <div class="pagination">
+
+                    <div>
+                        Showing <strong>1-6</strong>
+                        of <strong>48</strong> batches
+                    </div>
+
+                    <div class="pages">
+
+                        <button class="page active">
+                            1
+                        </button>
+
+                        <button class="page">
+                            2
+                        </button>
+
+                        <button class="page">
+                            3
+                        </button>
+
+                        <button class="page">
+                            4
+                        </button>
+
+                        <button class="page">
+                            5
+                        </button>
+
+                        <button class="page next">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ADD BATCH MODAL -->
+
+<div class="modal" id="batchModal">
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+
+            <div>
+
+                <h2>Add New Batch</h2>
+
+                <p>
+                    Enter batch information below.
+                </p>
+
+            </div>
+
+            <button id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="batchForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Batch Name</label>
+
+                    <input type="text"
+                        id="batchName"
+                        placeholder="e.g. MAT-A01"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Course</label>
+
+                    <select id="batchCourse" required>
+
+                        <option value="">
+                            Select course
+                        </option>
+
+                        <option>
+                            Mathematics
+                        </option>
+
+                        <option>
+                            Physics
+                        </option>
+
+                        <option>
+                            Chemistry
+                        </option>
+
+                        <option>
+                            Commerce
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Teacher</label>
+
+                    <input type="text"
+                        id="batchTeacher"
+                        placeholder="Enter teacher name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Room</label>
+
+                    <input type="text"
+                        id="batchRoom"
+                        placeholder="e.g. Room 101"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Start Time</label>
+
+                    <input type="time"
+                        id="startTime"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>End Time</label>
+
+                    <input type="time"
+                        id="endTime"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button type="button"
+                    class="cancel-btn"
+                    id="cancelModal">
+                    Cancel
+                </button>
+
+                <button type="submit"
+                    class="save-btn">
+                    Add Batch
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

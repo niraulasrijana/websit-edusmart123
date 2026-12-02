@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Students | EduSmart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="dashboard-page">
+
+<!--  SIDEBAR  -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-logo">
+
+        <div class="logo-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div>
+            <h2>EduSmart</h2>
+            <span>Smart Learning Platform</span>
+        </div>
+
+    </div>
+
+
+    <div class="user-profile">
+
+        <div class="user-avatar">
+            A
+        </div>
+
+        <div>
+            <strong>Admin User</strong>
+            <span>Institute Admin</span>
+        </div>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <p class="nav-title">MAIN MENU</p>
+
+        <a href="dashboard.html">
+            <i class="fa-solid fa-table-columns"></i>
+            Dashboard
+        </a>
+
+        <a href="students.html" class="active">
+            <i class="fa-solid fa-user-graduate"></i>
+            Students
+        </a>
+
+        <a href="teachers.html">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            Teachers
+        </a>
+
+        <a href="courses.html">
+            <i class="fa-solid fa-book-open"></i>
+            Courses
+        </a>
+
+        <a href="batches.html">
+            <i class="fa-solid fa-layer-group"></i>
+            Batches
+        </a>
+
+
+        <p class="nav-title">ACADEMICS</p>
+
+        <a href="attendence.html">
+            <i class="fa-solid fa-calendar-check"></i>
+            Attendance
+        </a>
+
+        <a href="assignment.html">
+            <i class="fa-solid fa-file-pen"></i>
+            Assignments
+        </a>
+
+        <a href="exams.html">
+            <i class="fa-solid fa-file-circle-check"></i>
+            Exams & Results
+        </a>
+
+        <a href="live-classes.html">
+            <i class="fa-solid fa-video"></i>
+            Live Classes
+        </a>
+
+
+        <p class="nav-title">MANAGEMENT</p>
+
+        <a href="fees.html">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            Fees & Payments
+        </a>
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-line"></i>
+            Reports
+        </a>
+
+        <a href="communication.html">
+            <i class="fa-solid fa-comments"></i>
+            Communication
+        </a>
+
+        <a href="ai-assistant.html">
+            <i class="fa-solid fa-brain"></i>
+            AI Assistant
+        </a>
+        <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+        <a href="login.html" class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!--  MAIN  -->
+
+<main class="dashboard-main">
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <button class="sidebar-toggle" id="sidebarToggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+
+        <div class="dashboard-search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="globalSearch"
+                placeholder="Search students...">
+
+        </div>
+
+
+        <div class="topbar-actions">
+
+            <button class="icon-btn">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <span class="notification-dot"></span>
+
+            </button>
+
+
+            <div class="top-profile">
+
+                <div class="top-avatar">
+                    A
+                </div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <span>Institute Admin</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENT -->
+
+    <section class="dashboard-content students-page">
+
+
+        <!-- PAGE HEADER -->
+
+        <div class="page-header">
+
+            <div>
+
+                <span class="section-tag">
+                    STUDENT MANAGEMENT
+                </span>
+
+                <h1>
+                    Students
+                </h1>
+
+                <p>
+                    Manage student profiles, admissions, courses,
+                    batches and academic information.
+                </p>
+
+            </div>
+
+
+            <button
+                class="action-primary"
+                id="addStudentBtn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add New Student
+
+            </button>
+
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="student-stat-grid">
+
+            <div class="student-stat">
+
+                <div class="student-stat-icon purple">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div>
+
+                    <span>Total Students</span>
+
+                    <strong>2,450</strong>
+
+                    <small>
+                        +12.5% this month
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="student-stat">
+
+                <div class="student-stat-icon green">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+
+                <div>
+
+                    <span>Active Students</span>
+
+                    <strong>2,107</strong>
+
+                    <small>
+                        86% of total
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="student-stat">
+
+                <div class="student-stat-icon orange">
+                    <i class="fa-solid fa-user-clock"></i>
+                </div>
+
+                <div>
+
+                    <span>Pending Admission</span>
+
+                    <strong>84</strong>
+
+                    <small>
+                        Needs attention
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="student-stat">
+
+                <div class="student-stat-icon blue">
+                    <i class="fa-solid fa-user-plus"></i>
+                </div>
+
+                <div>
+
+                    <span>New This Month</span>
+
+                    <strong>126</strong>
+
+                    <small>
+                        +8.4% growth
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FILTER PANEL -->
+
+        <div class="student-controls">
+
+            <div class="student-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="studentSearch"
+                    placeholder="Search by student name or email...">
+
+            </div>
+
+
+            <select id="courseFilter">
+
+                <option value="all">
+                    All Courses
+                </option>
+
+                <option value="JEE Advanced">
+                    JEE Advanced
+                </option>
+
+                <option value="NEET Preparation">
+                    NEET Preparation
+                </option>
+
+                <option value="UPSC Foundation">
+                    UPSC Foundation
+                </option>
+
+                <option value="Mathematics">
+                    Mathematics
+                </option>
+
+            </select>
+
+
+            <select id="statusFilter">
+
+                <option value="all">
+                    All Status
+                </option>
+
+                <option value="Active">
+                    Active
+                </option>
+
+                <option value="Pending">
+                    Pending
+                </option>
+
+                <option value="Inactive">
+                    Inactive
+                </option>
+
+            </select>
+
+
+            <button class="filter-btn">
+
+                <i class="fa-solid fa-filter"></i>
+
+                Filter
+
+            </button>
+
+        </div>
+
+
+        <!-- TABLE -->
+
+        <div class="students-table-panel">
+
+            <div class="table-top">
+
+                <div>
+
+                    <h3>
+                        Student List
+                    </h3>
+
+                    <p>
+                        Showing <strong id="studentCount">8</strong>
+                        students
+                    </p>
+
+                </div>
+
+
+                <div class="table-actions">
+
+                    <button class="export-btn">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        Export
+
+                    </button>
+
+                    <button class="more-btn">
+
+                        <i class="fa-solid fa-ellipsis"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="students-table-wrapper">
+
+                <table class="students-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                <input type="checkbox" id="selectAll">
+                            </th>
+
+                            <th>Student</th>
+
+                            <th>Student ID</th>
+
+                            <th>Course</th>
+
+                            <th>Batch</th>
+
+                            <th>Attendance</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="studentTableBody">
+
+
+                        <!-- STUDENT 1 -->
+
+                        <tr data-course="JEE Advanced"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar purple-avatar">
+                                        RS
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Rahul Sharma
+                                        </strong>
+
+                                        <span>
+                                            rahul@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1001
+                            </td>
+
+                            <td>
+                                JEE Advanced
+                            </td>
+
+                            <td>
+                                Batch A1
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:92%"></span>
+                                    </div>
+
+                                    <small>
+                                        92%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 2 -->
+
+                        <tr data-course="NEET Preparation"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar blue-avatar">
+                                        AP
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Ananya Patel
+                                        </strong>
+
+                                        <span>
+                                            ananya@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1002
+                            </td>
+
+                            <td>
+                                NEET Preparation
+                            </td>
+
+                            <td>
+                                Batch N2
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:88%"></span>
+                                    </div>
+
+                                    <small>
+                                        88%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 3 -->
+
+                        <tr data-course="Mathematics"
+                            data-status="Pending">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar green-avatar">
+                                        VK
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Vikas Kumar
+                                        </strong>
+
+                                        <span>
+                                            vikas@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1003
+                            </td>
+
+                            <td>
+                                Mathematics
+                            </td>
+
+                            <td>
+                                Batch M3
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:76%"></span>
+                                    </div>
+
+                                    <small>
+                                        76%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status pending">
+                                    Pending
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 4 -->
+
+                        <tr data-course="UPSC Foundation"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar orange-avatar">
+                                        PS
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Priya Singh
+                                        </strong>
+
+                                        <span>
+                                            priya@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1004
+                            </td>
+
+                            <td>
+                                UPSC Foundation
+                            </td>
+
+                            <td>
+                                Batch U1
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:95%"></span>
+                                    </div>
+
+                                    <small>
+                                        95%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 5 -->
+
+                        <tr data-course="JEE Advanced"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar pink-avatar">
+                                        AK
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Arjun Kumar
+                                        </strong>
+
+                                        <span>
+                                            arjun@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1005
+                            </td>
+
+                            <td>
+                                JEE Advanced
+                            </td>
+
+                            <td>
+                                Batch A2
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:90%"></span>
+                                    </div>
+
+                                    <small>
+                                        90%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 6 -->
+
+                        <tr data-course="NEET Preparation"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar cyan-avatar">
+                                        SK
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Sneha Kapoor
+                                        </strong>
+
+                                        <span>
+                                            sneha@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1006
+                            </td>
+
+                            <td>
+                                NEET Preparation
+                            </td>
+
+                            <td>
+                                Batch N1
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:94%"></span>
+                                    </div>
+
+                                    <small>
+                                        94%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 7 -->
+
+                        <tr data-course="Mathematics"
+                            data-status="Inactive">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar yellow-avatar">
+                                        RM
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Rohan Mehta
+                                        </strong>
+
+                                        <span>
+                                            rohan@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1007
+                            </td>
+
+                            <td>
+                                Mathematics
+                            </td>
+
+                            <td>
+                                Batch M2
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:61%"></span>
+                                    </div>
+
+                                    <small>
+                                        61%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status inactive">
+                                    Inactive
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- STUDENT 8 -->
+
+                        <tr data-course="UPSC Foundation"
+                            data-status="Active">
+
+                            <td>
+                                <input type="checkbox">
+                            </td>
+
+                            <td>
+
+                                <div class="student-cell">
+
+                                    <div class="student-avatar purple-avatar">
+                                        NS
+                                    </div>
+
+                                    <div>
+                                        <strong>
+                                            Neha Sharma
+                                        </strong>
+
+                                        <span>
+                                            neha@example.com
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                ES1008
+                            </td>
+
+                            <td>
+                                UPSC Foundation
+                            </td>
+
+                            <td>
+                                Batch U2
+                            </td>
+
+                            <td>
+
+                                <div class="attendance-value">
+
+                                    <div class="mini-progress">
+                                        <span style="width:89%"></span>
+                                    </div>
+
+                                    <small>
+                                        89%
+                                    </small>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="student-status active">
+                                    Active
+                                </span>
+
+                            </td>
+
+                            <td>
+                                <button class="row-action">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+
+            <div class="pagination">
+
+                <span>
+                    Showing 1-8 of 2,450 students
+                </span>
+
+                <div>
+
+                    <button class="page-btn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button class="page-btn active-page">
+                        1
+                    </button>
+
+                    <button class="page-btn">
+                        2
+                    </button>
+
+                    <button class="page-btn">
+                        3
+                    </button>
+
+                    <button class="page-btn">
+                        4
+                    </button>
+
+                    <button class="page-btn">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ADD STUDENT MODAL  -->
+
+<div class="modal-overlay" id="studentModal">
+
+    <div class="student-modal">
+
+        <div class="modal-header">
+
+            <div>
+
+                <h2>Add New Student</h2>
+
+                <p>
+                    Create a new student profile.
+                </p>
+
+            </div>
+
+            <button id="closeStudentModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="studentForm">
+
+            <div class="form-row">
+
+                <div class="modal-form-group">
+
+                    <label>First Name</label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        placeholder="Enter first name"
+                        required>
+
+                </div>
+
+
+                <div class="modal-form-group">
+
+                    <label>Last Name</label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        placeholder="Enter last name"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="modal-form-group">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        placeholder="student@example.com"
+                        required>
+
+                </div>
+
+
+                <div class="modal-form-group">
+
+                    <label>Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="studentPhone"
+                        placeholder="+91 9876543210"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="modal-form-group">
+
+                    <label>Course</label>
+
+                    <select id="studentCourse" required>
+
+                        <option value="">
+                            Select Course
+                        </option>
+
+                        <option>
+                            JEE Advanced
+                        </option>
+
+                        <option>
+                            NEET Preparation
+                        </option>
+
+                        <option>
+                            UPSC Foundation
+                        </option>
+
+                        <option>
+                            Mathematics
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="modal-form-group">
+
+                    <label>Batch</label>
+
+                    <select id="studentBatch" required>
+
+                        <option value="">
+                            Select Batch
+                        </option>
+
+                        <option>
+                            Batch A1
+                        </option>
+
+                        <option>
+                            Batch A2
+                        </option>
+
+                        <option>
+                            Batch N1
+                        </option>
+
+                        <option>
+                            Batch N2
+                        </option>
+
+                        <option>
+                            Batch M2
+                        </option>
+
+                        <option>
+                            Batch M3
+                        </option>
+
+                        <option>
+                            Batch U1
+                        </option>
+
+                        <option>
+                            Batch U2
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-form-group">
+
+                <label>Address</label>
+
+                <textarea
+                    id="studentAddress"
+                    placeholder="Enter student address"></textarea>
+
+            </div>
+
+
+            <div class="modal-buttons">
+
+                <button
+                    type="button"
+                    class="cancel-btn"
+                    id="cancelStudent">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    type="submit"
+                    class="save-btn">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Add Student
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Assistant | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-grid-2"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+                
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-school"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="attendance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-pen"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="exams.html">
+                <i class="fa-solid fa-file-circle-check"></i>
+                <span>Exams & Results</span>
+            </a>
+
+            <a href="live-classes.html">
+                <i class="fa-solid fa-video"></i>
+                <span>Live Classes</span>
+            </a>
+
+            <a href="communication.html">
+                <i class="fa-solid fa-comments"></i>
+                <span>Communication</span>
+            </a>
+
+            <a href="ai-assistant.html" class="active">
+                <i class="fa-solid fa-robot"></i>
+                <span>AI Assistant</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="login.html" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                    id="globalSearch"
+                    placeholder="Search...">
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="notification-btn"
+                    id="notificationBtn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">
+                        AU
+                    </div>
+
+                    <div class="admin-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>AI Assistant</h1>
+
+                    <p>
+                        Your intelligent assistant for institute management.
+                    </p>
+                </div>
+
+                <button class="clear-btn"
+                    id="clearChatBtn">
+
+                    <i class="fa-solid fa-trash"></i>
+                    Clear Chat
+
+                </button>
+
+            </div>
+
+
+            <!-- AI STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Queries</span>
+                        <h2>1,248</h2>
+                        <small>Questions answered</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Resolved</span>
+                        <h2>1,184</h2>
+                        <small>Successfully answered</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <span>Response Time</span>
+                        <h2>1.2s</h2>
+                        <small>Average response</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <div>
+                        <span>AI Accuracy</span>
+                        <h2>96%</h2>
+                        <small>Answer accuracy</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI AREA -->
+            <div class="ai-layout">
+
+                <!-- CHAT -->
+                <div class="chat-panel">
+
+                    <div class="chat-header">
+
+                        <div class="ai-profile">
+
+                            <div class="ai-avatar">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+
+                            <div>
+                                <h2>EduSmart AI</h2>
+
+                                <span>
+                                    <i class="fa-solid fa-circle"></i>
+                                    Online
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <button class="header-icon"
+                            id="helpAiBtn">
+
+                            <i class="fa-solid fa-circle-info"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- CHAT MESSAGES -->
+                    <div class="chat-messages" id="chatMessages">
+
+                        <div class="message ai-message">
+
+                            <div class="message-avatar">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+
+                            <div class="message-bubble">
+
+                                <p>
+                                    Hello! I'm EduSmart AI Assistant.
+                                    How can I help you today?
+                                </p>
+
+                                <span>Just now</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="message ai-message">
+
+                            <div class="message-avatar">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+
+                            <div class="message-bubble">
+
+                                <p>
+                                    You can ask me about students,
+                                    attendance, courses, fees, exams,
+                                    reports and live classes.
+                                </p>
+
+                                <span>Just now</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUGGESTIONS -->
+                    <div class="suggestions">
+
+                        <button onclick="askQuestion('Show today attendance')">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            Today's Attendance
+                        </button>
+
+                        <button onclick="askQuestion('Show pending fees')">
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+                            Pending Fees
+                        </button>
+
+                        <button onclick="askQuestion('Show upcoming exams')">
+                            <i class="fa-solid fa-file-circle-check"></i>
+                            Upcoming Exams
+                        </button>
+
+                        <button onclick="askQuestion('Show live classes')">
+                            <i class="fa-solid fa-video"></i>
+                            Live Classes
+                        </button>
+
+                    </div>
+
+
+                    <!-- INPUT -->
+                    <form class="chat-input-area"
+                        id="chatForm">
+
+                        <input type="text"
+                            id="messageInput"
+                            placeholder="Ask EduSmart AI anything..."
+                            autocomplete="off">
+
+                        <button type="submit">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- RIGHT PANEL -->
+                <div class="side-panel">
+
+                    <!-- QUICK ACTIONS -->
+                    <div class="panel">
+
+                        <div class="panel-title">
+
+                            <div>
+                                <h3>AI Capabilities</h3>
+
+                                <p>
+                                    What AI can help with
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="capability">
+
+                            <div class="capability-icon blue">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <div>
+                                <strong>Student Insights</strong>
+                                <span>
+                                    Analyze student performance
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="capability">
+
+                            <div class="capability-icon green">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+
+                            <div>
+                                <strong>Analytics</strong>
+                                <span>
+                                    Generate academic insights
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="capability">
+
+                            <div class="capability-icon orange">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+
+                            <div>
+                                <strong>Attendance</strong>
+                                <span>
+                                    Track attendance patterns
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="capability">
+
+                            <div class="capability-icon purple">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                            </div>
+
+                            <div>
+                                <strong>Fee Insights</strong>
+                                <span>
+                                    Check payment information
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RECENT QUESTIONS -->
+                    <div class="panel">
+
+                        <div class="panel-title">
+
+                            <div>
+                                <h3>Recent Questions</h3>
+
+                                <p>
+                                    Your recent AI queries
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="recent-question"
+                            onclick="askQuestion('How many students are absent today?')">
+
+                            <i class="fa-regular fa-message"></i>
+
+                            <span>
+                                How many students are absent today?
+                            </span>
+
+                        </div>
+
+
+                        <div class="recent-question"
+                            onclick="askQuestion('Show top performing students')">
+
+                            <i class="fa-regular fa-message"></i>
+
+                            <span>
+                                Show top performing students
+                            </span>
+
+                        </div>
+
+
+                        <div class="recent-question"
+                            onclick="askQuestion('How much fee is pending?')">
+
+                            <i class="fa-regular fa-message"></i>
+
+                            <span>
+                                How much fee is pending?
+                            </span>
+
+                        </div>
+
+
+                        <div class="recent-question"
+                            onclick="askQuestion('Show upcoming live classes')">
+
+                            <i class="fa-regular fa-message"></i>
+
+                            <span>
+                                Show upcoming live classes
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AI STATUS -->
+                    <div class="ai-status">
+
+                        <div class="status-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+
+                        <div>
+                            <strong>AI System Active</strong>
+
+                            <span>
+                                Your institute data is securely processed.
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 `   

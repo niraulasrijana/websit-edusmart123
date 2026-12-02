@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Management | EduSmart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="profile">
+            <div class="profile-avatar">AU</div>
+
+            <div class="profile-info">
+                <h4>Admin User</h4>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="students.html">
+                    <i class="fas fa-user-graduate"></i>
+                    <span>Students</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="teachers.html">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Teachers</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="courses.html">
+                    <i class="fas fa-book"></i>
+                    <span>Courses</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="batches.html">
+                    <i class="fas fa-layer-group"></i>
+                    <span>Batches</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="academics.html">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Academics</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="management.html" class="active">
+                    <i class="fas fa-cog"></i>
+                    <span>Management</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input
+                    type="text"
+                    id="globalSearch"
+                    placeholder="Search..."
+                >
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="notification" id="notification">
+                    <i class="far fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+
+                <div class="admin-user">
+                    <div class="admin-avatar">AU</div>
+                    <span>Admin User</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Management</h1>
+
+                    <p>
+                        Manage users, roles, permissions and institute settings.
+                    </p>
+                </div>
+
+                <button class="btn-primary" id="addUserBtn">
+                    <i class="fas fa-plus"></i>
+                    Add New User
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+
+                    <h3>248</h3>
+                    <p>Total Users</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                    </div>
+
+                    <h3>231</h3>
+                    <p>Active Users</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                    </div>
+
+                    <h3>6</h3>
+                    <p>Roles</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                    </div>
+
+                    <h3>18</h3>
+                    <p>Notifications</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TABS -->
+            <div class="tabs">
+
+                <button class="tab-btn active" data-tab="users">
+                    Users
+                </button>
+
+                <button class="tab-btn" data-tab="roles">
+                    Roles & Permissions
+                </button>
+
+                <button class="tab-btn" data-tab="settings">
+                    Settings
+                </button>
+
+                <button class="tab-btn" data-tab="notifications">
+                    Notifications
+                </button>
+
+            </div>
+
+
+            <!-- USERS -->
+            <div class="tab-content active" id="users">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>User Management</h2>
+                        <p>Manage institute users and their access.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="filter-area">
+
+                    <input
+                        type="text"
+                        id="userSearch"
+                        placeholder="Search users..."
+                    >
+
+                    <select id="roleFilter">
+
+                        <option value="all">
+                            All Roles
+                        </option>
+
+                        <option value="admin">
+                            Admin
+                        </option>
+
+                        <option value="teacher">
+                            Teacher
+                        </option>
+
+                        <option value="staff">
+                            Staff
+                        </option>
+
+                    </select>
+
+                    <button class="export-btn" id="exportUsers">
+                        <i class="fas fa-download"></i>
+                        Export
+                    </button>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table id="userTable">
+
+                        <thead>
+
+                        <tr>
+                            <th>User</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Last Login</th>
+                            <th>Action</th>
+                        </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                        <tr>
+                            <td>
+                                <div class="user-info">
+                                    <div class="user-avatar">AU</div>
+
+                                    <div>
+                                        <strong>Admin User</strong>
+                                        <small>USR001</small>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>admin@edusmart.com</td>
+
+                            <td>
+                                <span class="role admin">
+                                    Admin
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>Today, 09:15 AM</td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>
+                                <div class="user-info">
+                                    <div class="user-avatar">
+                                        RS
+                                    </div>
+
+                                    <div>
+                                        <strong>Rajesh Sharma</strong>
+                                        <small>USR002</small>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>rajesh@edusmart.com</td>
+
+                            <td>
+                                <span class="role teacher">
+                                    Teacher
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>Today, 08:42 AM</td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>
+                                <div class="user-info">
+                                    <div class="user-avatar">
+                                        PM
+                                    </div>
+
+                                    <div>
+                                        <strong>Priya Mehta</strong>
+                                        <small>USR003</small>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>priya@edusmart.com</td>
+
+                            <td>
+                                <span class="role staff">
+                                    Staff
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="status active">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td>Yesterday, 06:30 PM</td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>
+                                <div class="user-info">
+                                    <div class="user-avatar">
+                                        VK
+                                    </div>
+
+                                    <div>
+                                        <strong>Vikas Kumar</strong>
+                                        <small>USR004</small>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>vikas@edusmart.com</td>
+
+                            <td>
+                                <span class="role teacher">
+                                    Teacher
+                                </span>
+                            </td>
+
+                            <td>
+                                <span class="status inactive">
+                                    Inactive
+                                </span>
+                            </td>
+
+                            <td>25 Nov 2026</td>
+
+                            <td>
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </td>
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROLES -->
+            <div class="tab-content" id="roles">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Roles & Permissions</h2>
+
+                        <p>
+                            Control access levels for different users.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="role-grid">
+
+                    <div class="role-card">
+                        <div class="role-icon admin-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+
+                        <h3>Administrator</h3>
+
+                        <p>
+                            Full access to all institute modules.
+                        </p>
+
+                        <span>12 Permissions</span>
+                    </div>
+
+
+                    <div class="role-card">
+                        <div class="role-icon teacher-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+
+                        <h3>Teacher</h3>
+
+                        <p>
+                            Manage classes, attendance and students.
+                        </p>
+
+                        <span>8 Permissions</span>
+                    </div>
+
+
+                    <div class="role-card">
+                        <div class="role-icon staff-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+
+                        <h3>Staff</h3>
+
+                        <p>
+                            Access administrative and daily operations.
+                        </p>
+
+                        <span>6 Permissions</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SETTINGS -->
+            <div class="tab-content" id="settings">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Institute Settings</h2>
+
+                        <p>
+                            Manage general institute configuration.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="settings-list">
+
+                    <div class="setting-item">
+                        <div>
+                            <h3>Institute Information</h3>
+                            <p>Update institute name and contact details.</p>
+                        </div>
+
+                        <button class="setting-btn">
+                            Manage
+                        </button>
+                    </div>
+
+
+                    <div class="setting-item">
+                        <div>
+                            <h3>Academic Session</h3>
+                            <p>Current session: 2026-27</p>
+                        </div>
+
+                        <button class="setting-btn">
+                            Manage
+                        </button>
+                    </div>
+
+
+                    <div class="setting-item">
+                        <div>
+                            <h3>Notifications</h3>
+                            <p>Configure system notification preferences.</p>
+                        </div>
+
+                        <button class="setting-btn">
+                            Manage
+                        </button>
+                    </div>
+
+
+                    <div class="setting-item">
+                        <div>
+                            <h3>Security</h3>
+                            <p>Manage password and account security.</p>
+                        </div>
+
+                        <button class="setting-btn">
+                            Manage
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NOTIFICATIONS -->
+            <div class="tab-content" id="notifications">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Notifications</h2>
+
+                        <p>
+                            Recent system notifications.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="notification-list">
+
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+
+                        <div>
+                            <h3>New teacher added</h3>
+                            <p>Rajesh Sharma was added successfully.</p>
+                            <small>10 minutes ago</small>
+                        </div>
+                    </div>
+
+
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+
+                        <div>
+                            <h3>Academic schedule updated</h3>
+                            <p>Monday timetable has been updated.</p>
+                            <small>1 hour ago</small>
+                        </div>
+                    </div>
+
+
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+
+                        <div>
+                            <h3>System notification</h3>
+                            <p>Monthly attendance report is ready.</p>
+                            <small>Yesterday</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ADD USER MODAL -->
+
+<div class="modal" id="userModal">
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+
+            <h2>Add New User</h2>
+
+            <button class="close-modal" id="closeModal">
+                &times;
+            </button>
+
+        </div>
+
+
+        <form id="userForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        required
+                        placeholder="Enter full name">
+                </div>
+
+
+                <div class="form-group">
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        placeholder="Enter email">
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Role</label>
+
+                <select id="userRole" required>
+
+                    <option value="">
+                        Select Role
+                    </option>
+
+                    <option value="Admin">
+                        Admin
+                    </option>
+
+                    <option value="Teacher">
+                        Teacher
+                    </option>
+
+                    <option value="Staff">
+                        Staff
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-actions">
+
+                <button
+                    type="button"
+                    class="btn-secondary"
+                    id="cancelBtn">
+                    Cancel
+                </button>
+
+                <button
+                    type="submit"
+                    class="btn-primary">
+                    Add User
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

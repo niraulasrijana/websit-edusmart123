@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Communication | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-grid-2"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-school"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="attendance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-pen"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="exams.html">
+                <i class="fa-solid fa-file-circle-check"></i>
+                <span>Exams & Results</span>
+            </a>
+
+            <a href="live-classes.html">
+                <i class="fa-solid fa-video"></i>
+                <span>Live Classes</span>
+            </a>
+
+            <a href="communication.html" class="active">
+                <i class="fa-solid fa-comments"></i>
+                <span>Communication</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text"
+                    id="searchInput"
+                    placeholder="Search messages, announcements...">
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn"
+                    id="notificationBtn">
+
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">
+                        AU
+                    </div>
+
+                    <div class="admin-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Communication</h1>
+                    <p>Communicate with students, teachers and parents.</p>
+                </div>
+
+                <button class="primary-btn"
+                    id="composeBtn">
+
+                    <i class="fa-solid fa-pen"></i>
+                    Compose Message
+
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Messages</span>
+                        <h2>1,248</h2>
+                        <small>All communications</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+
+                    <div>
+                        <span>Sent Today</span>
+                        <h2>86</h2>
+                        <small>Messages sent today</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-envelope-open"></i>
+                    </div>
+
+                    <div>
+                        <span>Unread</span>
+                        <h2>24</h2>
+                        <small>Unread messages</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+
+                    <div>
+                        <span>Announcements</span>
+                        <h2>18</h2>
+                        <small>Published announcements</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMMUNICATION LAYOUT -->
+            <div class="communication-grid">
+
+                <!-- LEFT -->
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h2>Messages</h2>
+                            <p>Recent conversations</p>
+                        </div>
+
+                        <select id="messageFilter">
+                            <option value="all">All</option>
+                            <option value="unread">Unread</option>
+                            <option value="student">Students</option>
+                            <option value="teacher">Teachers</option>
+                            <option value="parent">Parents</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="message-list">
+
+                        <div class="message-item unread"
+                            data-type="student"
+                            onclick="openMessage('Rahul Sharma')">
+
+                            <div class="person-avatar blue-avatar">
+                                RS
+                            </div>
+
+                            <div class="message-content">
+
+                                <div class="message-top">
+                                    <strong>Rahul Sharma</strong>
+                                    <span>10:30 AM</span>
+                                </div>
+
+                                <p>
+                                    I have a question regarding tomorrow's examination.
+                                </p>
+
+                                <small>Student</small>
+
+                            </div>
+
+                            <span class="unread-dot"></span>
+
+                        </div>
+
+
+                        <div class="message-item"
+                            data-type="teacher"
+                            onclick="openMessage('Priya Mehta')">
+
+                            <div class="person-avatar green-avatar">
+                                PM
+                            </div>
+
+                            <div class="message-content">
+
+                                <div class="message-top">
+                                    <strong>Priya Mehta</strong>
+                                    <span>09:45 AM</span>
+                                </div>
+
+                                <p>
+                                    The JEE class schedule has been updated.
+                                </p>
+
+                                <small>Teacher</small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="message-item unread"
+                            data-type="parent"
+                            onclick="openMessage('Anita Sharma')">
+
+                            <div class="person-avatar purple-avatar">
+                                AS
+                            </div>
+
+                            <div class="message-content">
+
+                                <div class="message-top">
+                                    <strong>Anita Sharma</strong>
+                                    <span>09:10 AM</span>
+                                </div>
+
+                                <p>
+                                    Please share Rahul's attendance report.
+                                </p>
+
+                                <small>Parent</small>
+
+                            </div>
+
+                            <span class="unread-dot"></span>
+
+                        </div>
+
+
+                        <div class="message-item"
+                            data-type="student"
+                            onclick="openMessage('Ananya Patel')">
+
+                            <div class="person-avatar orange-avatar">
+                                AP
+                            </div>
+
+                            <div class="message-content">
+
+                                <div class="message-top">
+                                    <strong>Ananya Patel</strong>
+                                    <span>Yesterday</span>
+                                </div>
+
+                                <p>
+                                    Thank you for sharing the study material.
+                                </p>
+
+                                <small>Student</small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="message-item"
+                            data-type="teacher"
+                            onclick="openMessage('Amit Mishra')">
+
+                            <div class="person-avatar blue-avatar">
+                                AM
+                            </div>
+
+                            <div class="message-content">
+
+                                <div class="message-top">
+                                    <strong>Amit Mishra</strong>
+                                    <span>Yesterday</span>
+                                </div>
+
+                                <p>
+                                    Chemistry assignment has been uploaded.
+                                </p>
+
+                                <small>Teacher</small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT -->
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h2>Announcements</h2>
+                            <p>Institute-wide announcements</p>
+                        </div>
+
+                        <button class="text-btn"
+                            id="announcementBtn">
+                            <i class="fa-solid fa-plus"></i>
+                            New
+                        </button>
+
+                    </div>
+
+
+                    <div class="announcement-list">
+
+                        <div class="announcement">
+
+                            <div class="announcement-icon blue">
+                                <i class="fa-solid fa-calendar"></i>
+                            </div>
+
+                            <div>
+                                <h3>Examination Schedule Released</h3>
+
+                                <p>
+                                    The December examination schedule
+                                    has been published.
+                                </p>
+
+                                <span>
+                                    28 Nov 2026 • Academic
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="announcement">
+
+                            <div class="announcement-icon green">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+
+                            <div>
+                                <h3>New Live Classes Available</h3>
+
+                                <p>
+                                    New online classes are available
+                                    for JEE and NEET batches.
+                                </p>
+
+                                <span>
+                                    27 Nov 2026 • Classes
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="announcement">
+
+                            <div class="announcement-icon orange">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                            </div>
+
+                            <div>
+                                <h3>Fee Payment Reminder</h3>
+
+                                <p>
+                                    Students with pending fees are
+                                    requested to complete payment.
+                                </p>
+
+                                <span>
+                                    26 Nov 2026 • Fees
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK COMMUNICATION -->
+            <div class="panel quick-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Quick Communication</h2>
+                        <p>Send messages to specific groups</p>
+                    </div>
+
+                </div>
+
+
+                <div class="quick-grid">
+
+                    <button onclick="sendToStudents()">
+
+                        <div class="quick-icon blue">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+
+                        <div>
+                            <strong>Students</strong>
+                            <span>Send message to students</span>
+                        </div>
+
+                    </button>
+
+
+                    <button onclick="sendToTeachers()">
+
+                        <div class="quick-icon green">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+
+                        <div>
+                            <strong>Teachers</strong>
+                            <span>Send message to teachers</span>
+                        </div>
+
+                    </button>
+
+
+                    <button onclick="sendToParents()">
+
+                        <div class="quick-icon purple">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <div>
+                            <strong>Parents</strong>
+                            <span>Send message to parents</span>
+                        </div>
+
+                    </button>
+
+
+                    <button onclick="sendAnnouncement()">
+
+                        <div class="quick-icon orange">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+
+                        <div>
+                            <strong>Announcement</strong>
+                            <span>Publish institute announcement</span>
+                        </div>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- COMPOSE MODAL -->
+<div class="modal-overlay" id="composeModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+
+            <div>
+                <h2>Compose Message</h2>
+                <p>Send a new communication.</p>
+            </div>
+
+            <button class="close-btn" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="messageForm">
+
+            <div class="form-group">
+
+                <label>Send To</label>
+
+                <select id="recipient" required>
+
+                    <option value="">
+                        Select recipient
+                    </option>
+
+                    <option>Students</option>
+                    <option>Teachers</option>
+                    <option>Parents</option>
+                    <option>All Users</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Subject</label>
+
+                <input type="text"
+                    id="subject"
+                    placeholder="Enter message subject"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Message</label>
+
+                <textarea id="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button type="button"
+                    class="cancel-btn"
+                    id="cancelModal">
+                    Cancel
+                </button>
+
+                <button type="submit"
+                    class="primary-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Send Message
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

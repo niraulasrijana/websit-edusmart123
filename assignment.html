@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignments | EduSmart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo-area">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="profile-box">
+            <div class="avatar">AU</div>
+
+            <div>
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="attendance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="assignment.html" class="active">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+                <small>18</small>
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="globalSearch"
+                    placeholder="Search assignments...">
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>3</span>
+                </button>
+
+                <div class="admin-info">
+
+                    <div class="top-avatar">
+                        AU
+                    </div>
+
+                    <div>
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Assignments</h1>
+
+                    <p>
+                        Create, manage and track student assignments.
+                    </p>
+                </div>
+
+                <button class="primary-btn" id="addAssignmentBtn">
+                    <i class="fa-solid fa-plus"></i>
+                    Create Assignment
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Assignments</span>
+                        <h2>186</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Published</span>
+                        <h2>142</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <span>Pending Review</span>
+                        <h2>28</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <span>Submissions</span>
+                        <h2>1,248</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FILTER -->
+            <div class="filter-card">
+
+                <div class="filter-group">
+
+                    <label>Search</label>
+
+                    <div class="input-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            id="assignmentSearch"
+                            placeholder="Search assignment...">
+
+                    </div>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label>Course</label>
+
+                    <select id="courseFilter">
+
+                        <option value="all">All Courses</option>
+                        <option value="jee">JEE Preparation</option>
+                        <option value="neet">NEET Preparation</option>
+                        <option value="upsc">UPSC Foundation</option>
+                        <option value="banking">Banking</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label>Status</label>
+
+                    <select id="statusFilter">
+
+                        <option value="all">All Status</option>
+                        <option value="published">Published</option>
+                        <option value="draft">Draft</option>
+                        <option value="review">Pending Review</option>
+
+                    </select>
+
+                </div>
+
+
+                <button class="filter-btn" id="applyFilterBtn">
+                    <i class="fa-solid fa-filter"></i>
+                    Apply
+                </button>
+
+            </div>
+
+
+            <!-- ASSIGNMENTS TABLE -->
+            <div class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+                        <h3>Assignment List</h3>
+                        <p>Recently created assignments</p>
+                    </div>
+
+                    <button class="export-btn" id="exportBtn">
+                        <i class="fa-solid fa-download"></i>
+                        Export
+                    </button>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table id="assignmentTable">
+
+                        <thead>
+
+                        <tr>
+                            <th>Assignment</th>
+                            <th>Course</th>
+                            <th>Teacher</th>
+                            <th>Due Date</th>
+                            <th>Submissions</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                        <tr>
+
+                            <td>
+                                <div class="assignment-name">
+                                    <div class="assignment-icon">
+                                        <i class="fa-solid fa-file"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>Physics Motion & Laws</strong>
+                                        <span>Assignment #001</span>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>JEE Preparation</td>
+
+                            <td>Rahul Sharma</td>
+
+                            <td>05 Dec 2026</td>
+
+                            <td>86 / 120</td>
+
+                            <td>
+                                <span class="status published">
+                                    Published
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="action-buttons">
+
+                                    <button
+                                        class="view-btn"
+                                        onclick="viewAssignment('Physics Motion & Laws')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button
+                                        class="edit-btn"
+                                        onclick="editAssignment('Physics Motion & Laws')">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                </div>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <div class="assignment-name">
+
+                                    <div class="assignment-icon">
+                                        <i class="fa-solid fa-file"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>Human Anatomy</strong>
+                                        <span>Assignment #002</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>NEET Preparation</td>
+
+                            <td>Ananya Mehta</td>
+
+                            <td>07 Dec 2026</td>
+
+                            <td>92 / 150</td>
+
+                            <td>
+                                <span class="status published">
+                                    Published
+                                </span>
+                            </td>
+
+                            <td>
+
+                                <div class="action-buttons">
+
+                                    <button
+                                        class="view-btn"
+                                        onclick="viewAssignment('Human Anatomy')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button
+                                        class="edit-btn"
+                                        onclick="editAssignment('Human Anatomy')">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <div class="assignment-name">
+
+                                    <div class="assignment-icon">
+                                        <i class="fa-solid fa-file"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>Indian Polity</strong>
+                                        <span>Assignment #003</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>UPSC Foundation</td>
+
+                            <td>Vikash Kumar</td>
+
+                            <td>10 Dec 2026</td>
+
+                            <td>54 / 100</td>
+
+                            <td>
+                                <span class="status review">
+                                    Pending Review
+                                </span>
+                            </td>
+
+                            <td>
+
+                                <div class="action-buttons">
+
+                                    <button
+                                        class="view-btn"
+                                        onclick="viewAssignment('Indian Polity')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button
+                                        class="edit-btn"
+                                        onclick="editAssignment('Indian Polity')">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <div class="assignment-name">
+
+                                    <div class="assignment-icon">
+                                        <i class="fa-solid fa-file"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>Quantitative Aptitude</strong>
+                                        <span>Assignment #004</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>Banking</td>
+
+                            <td>Priya Mehta</td>
+
+                            <td>12 Dec 2026</td>
+
+                            <td>38 / 80</td>
+
+                            <td>
+                                <span class="status draft">
+                                    Draft
+                                </span>
+                            </td>
+
+                            <td>
+
+                                <div class="action-buttons">
+
+                                    <button
+                                        class="view-btn"
+                                        onclick="viewAssignment('Quantitative Aptitude')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button
+                                        class="edit-btn"
+                                        onclick="editAssignment('Quantitative Aptitude')">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <div class="assignment-name">
+
+                                    <div class="assignment-icon">
+                                        <i class="fa-solid fa-file"></i>
+                                    </div>
+
+                                    <div>
+                                        <strong>Chemical Reactions</strong>
+                                        <span>Assignment #005</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>NEET Preparation</td>
+
+                            <td>Amit Mishra</td>
+
+                            <td>15 Dec 2026</td>
+
+                            <td>76 / 130</td>
+
+                            <td>
+                                <span class="status published">
+                                    Published
+                                </span>
+                            </td>
+
+                            <td>
+
+                                <div class="action-buttons">
+
+                                    <button
+                                        class="view-btn"
+                                        onclick="viewAssignment('Chemical Reactions')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button
+                                        class="edit-btn"
+                                        onclick="editAssignment('Chemical Reactions')">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTTOM CARDS -->
+            <div class="bottom-grid">
+
+                <div class="info-card">
+
+                    <div class="info-header">
+                        <h3>Submission Overview</h3>
+
+                        <button id="submissionDetailsBtn">
+                            View Details
+                        </button>
+                    </div>
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>Submitted</span>
+                            <strong>78%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress submitted-progress"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>Pending</span>
+                            <strong>22%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress pending-progress"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <div class="info-header">
+                        <h3>Upcoming Deadlines</h3>
+
+                        <button id="deadlineBtn">
+                            View All
+                        </button>
+                    </div>
+
+                    <div class="deadline">
+
+                        <div class="date-box">
+                            <strong>05</strong>
+                            <span>DEC</span>
+                        </div>
+
+                        <div>
+                            <strong>Physics Motion & Laws</strong>
+                            <span>JEE Preparation</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="deadline">
+
+                        <div class="date-box">
+                            <strong>07</strong>
+                            <span>DEC</span>
+                        </div>
+
+                        <div>
+                            <strong>Human Anatomy</strong>
+                            <span>NEET Preparation</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CREATE ASSIGNMENT MODAL -->
+<div class="modal" id="assignmentModal">
+
+    <div class="modal-box">
+
+        <button class="close-btn" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Create Assignment</h2>
+
+        <p>Add a new assignment for students.</p>
+
+        <form id="assignmentForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>Assignment Title</label>
+
+                    <input
+                        type="text"
+                        id="assignmentTitle"
+                        placeholder="Enter assignment title"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Course</label>
+
+                    <select id="assignmentCourse" required>
+
+                        <option value="">Select Course</option>
+                        <option>JEE Preparation</option>
+                        <option>NEET Preparation</option>
+                        <option>UPSC Foundation</option>
+                        <option>Banking</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>Due Date</label>
+
+                    <input
+                        type="date"
+                        id="dueDate"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Teacher</label>
+
+                    <input
+                        type="text"
+                        id="teacherName"
+                        placeholder="Teacher name"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Description</label>
+
+                <textarea
+                    id="assignmentDescription"
+                    rows="3"
+                    placeholder="Enter assignment description"></textarea>
+
+            </div>
+
+
+            <button type="submit" class="primary-btn full-btn">
+                <i class="fa-solid fa-plus"></i>
+                Create Assignment
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

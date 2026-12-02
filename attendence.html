@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="attendance.html" class="active">
+                <i class="fa-solid fa-user-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="#" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                    id="globalSearch"
+                    placeholder="Search attendance...">
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn"
+                    id="notificationBtn">
+
+                    <i class="fa-regular fa-bell"></i>
+                    <span>3</span>
+
+                </button>
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">
+                        AU
+                    </div>
+
+                    <div>
+                        <strong>Admin User</strong>
+                        <small>Administrator</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Attendance Management</h1>
+
+                    <p>
+                        Track and manage student attendance.
+                    </p>
+                </div>
+
+                <button class="primary-btn"
+                    id="markAttendanceBtn">
+
+                    <i class="fa-solid fa-user-check"></i>
+                    Mark Attendance
+
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Students</span>
+                        <h3>2,458</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Present Today</span>
+                        <h3>2,247</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon red">
+                        <i class="fa-solid fa-user-xmark"></i>
+                    </div>
+
+                    <div>
+                        <span>Absent Today</span>
+                        <h3>211</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <div>
+                        <span>Attendance Rate</span>
+                        <h3>91.4%</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FILTER BAR -->
+            <div class="filter-card">
+
+                <div class="filter-group">
+
+                    <label>Date</label>
+
+                    <input type="date"
+                        id="attendanceDate"
+                        value="2026-11-28">
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label>Course</label>
+
+                    <select id="courseFilter">
+
+                        <option value="all">
+                            All Courses
+                        </option>
+
+                        <option>
+                            JEE Preparation
+                        </option>
+
+                        <option>
+                            NEET Preparation
+                        </option>
+
+                        <option>
+                            UPSC Foundation
+                        </option>
+
+                        <option>
+                            Banking
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label>Batch</label>
+
+                    <select id="batchFilter">
+
+                        <option value="all">
+                            All Batches
+                        </option>
+
+                        <option>
+                            JEE-A
+                        </option>
+
+                        <option>
+                            NEET-A
+                        </option>
+
+                        <option>
+                            UPSC-1
+                        </option>
+
+                        <option>
+                            BANK-1
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button class="filter-btn"
+                    id="applyFilterBtn">
+
+                    <i class="fa-solid fa-filter"></i>
+                    Apply Filter
+
+                </button>
+
+            </div>
+
+
+            <!-- CONTENT GRID -->
+            <div class="content-grid">
+
+                <!-- ATTENDANCE TABLE -->
+                <div class="table-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h2>Today's Attendance</h2>
+
+                            <p>
+                                Student attendance records
+                            </p>
+                        </div>
+
+                        <button class="export-btn"
+                            id="exportBtn">
+
+                            <i class="fa-solid fa-download"></i>
+                            Export
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Course</th>
+                                    <th>Batch</th>
+                                    <th>Time</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="attendanceTable">
+
+                                <tr>
+
+                                    <td>
+                                        <div class="student-cell">
+
+                                            <div class="avatar">
+                                                RS
+                                            </div>
+
+                                            <div>
+                                                <strong>
+                                                    Rahul Sharma
+                                                </strong>
+
+                                                <small>
+                                                    STU001
+                                                </small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>JEE Preparation</td>
+
+                                    <td>JEE-A</td>
+
+                                    <td>09:02 AM</td>
+
+                                    <td>
+                                        <span class="status present">
+                                            Present
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewAttendance('Rahul Sharma')">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="student-cell">
+
+                                            <div class="avatar">
+                                                AP
+                                            </div>
+
+                                            <div>
+                                                <strong>
+                                                    Ananya Patel
+                                                </strong>
+
+                                                <small>
+                                                    STU002
+                                                </small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>NEET Preparation</td>
+
+                                    <td>NEET-A</td>
+
+                                    <td>09:15 AM</td>
+
+                                    <td>
+                                        <span class="status present">
+                                            Present
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewAttendance('Ananya Patel')">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="student-cell">
+
+                                            <div class="avatar">
+                                                VK
+                                            </div>
+
+                                            <div>
+                                                <strong>
+                                                    Vikash Kumar
+                                                </strong>
+
+                                                <small>
+                                                    STU003
+                                                </small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>UPSC Foundation</td>
+
+                                    <td>UPSC-1</td>
+
+                                    <td>--</td>
+
+                                    <td>
+                                        <span class="status absent">
+                                            Absent
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewAttendance('Vikash Kumar')">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="student-cell">
+
+                                            <div class="avatar">
+                                                PM
+                                            </div>
+
+                                            <div>
+                                                <strong>
+                                                    Priya Mehta
+                                                </strong>
+
+                                                <small>
+                                                    STU004
+                                                </small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>Banking</td>
+
+                                    <td>BANK-1</td>
+
+                                    <td>09:08 AM</td>
+
+                                    <td>
+                                        <span class="status present">
+                                            Present
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewAttendance('Priya Mehta')">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="student-cell">
+
+                                            <div class="avatar">
+                                                AM
+                                            </div>
+
+                                            <div>
+                                                <strong>
+                                                    Amit Mishra
+                                                </strong>
+
+                                                <small>
+                                                    STU005
+                                                </small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>JEE Preparation</td>
+
+                                    <td>JEE-A</td>
+
+                                    <td>--</td>
+
+                                    <td>
+                                        <span class="status late">
+                                            Late
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewAttendance('Amit Mishra')">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SIDE CARD -->
+                <div class="summary-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h2>Attendance Summary</h2>
+                            <p>Today's overview</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="attendance-circle">
+
+                        <div class="circle-inner">
+                            <strong>91.4%</strong>
+                            <span>Attendance</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-list">
+
+                        <div class="summary-row">
+
+                            <div>
+                                <span class="dot present-dot"></span>
+                                Present
+                            </div>
+
+                            <strong>2,247</strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <div>
+                                <span class="dot absent-dot"></span>
+                                Absent
+                            </div>
+
+                            <strong>211</strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <div>
+                                <span class="dot late-dot"></span>
+                                Late
+                            </div>
+
+                            <strong>76</strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MONTHLY ATTENDANCE -->
+            <div class="monthly-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h2>Monthly Attendance</h2>
+                        <p>Attendance performance overview</p>
+                    </div>
+
+                    <select id="monthSelect">
+                        <option>November 2026</option>
+                        <option>October 2026</option>
+                        <option>September 2026</option>
+                    </select>
+
+                </div>
+
+
+                <div class="progress-list">
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>JEE Preparation</span>
+                            <strong>94%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:94%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>NEET Preparation</span>
+                            <strong>92%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:92%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>UPSC Foundation</span>
+                            <strong>88%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:88%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div>
+                            <span>Banking</span>
+                            <strong>91%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span style="width:91%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | EduSmart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="dashboard-page">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-logo">
+
+        <div class="logo-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div>
+            <h2>EduSmart</h2>
+            <span>Smart Learning Platform</span>
+        </div>
+
+    </div>
+
+
+    <div class="user-profile">
+
+        <div class="user-avatar">
+            A
+        </div>
+
+        <div>
+            <strong>Admin User</strong>
+            <span>Institute Admin</span>
+        </div>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <p class="nav-title">MAIN MENU</p>
+
+        <a href="dashboard.html" class="active">
+            <i class="fa-solid fa-grid-2"></i>
+            Dashboard
+        </a>
+
+        <a href="students.html">
+            <i class="fa-solid fa-user-graduate"></i>
+            Students
+        </a>
+
+        <a href="teachers.html">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            Teachers
+        </a>
+
+        <a href="courses.html">
+            <i class="fa-solid fa-book-open"></i>
+            Courses
+        </a>
+
+        <a href="batches.html">
+            <i class="fa-solid fa-layer-group"></i>
+            Batches
+        </a>
+
+
+        <p class="nav-title">ACADEMICS</p>
+
+        <a href="attendence.html">
+            <i class="fa-solid fa-calendar-check"></i>
+            Attendance
+        </a>
+
+        <a href="assignment.html">
+            <i class="fa-solid fa-file-pen"></i>
+            Assignments
+        </a>
+
+        <a href="exams.html">
+            <i class="fa-solid fa-file-circle-check"></i>
+            Exams & Results
+        </a>
+
+        <a href="live-classes.html">
+            <i class="fa-solid fa-video"></i>
+            Live Classes
+        </a>
+
+
+        <p class="nav-title">MANAGEMENT</p>
+
+        <a href="fees.html">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            Fees & Payments
+        </a>
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-line"></i>
+            Reports
+        </a>
+
+        <a href="communication.html">
+            <i class="fa-solid fa-comments"></i>
+            Communication
+        </a>
+
+        <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+        <a href="ai-assistant.html">
+            <i class="fa-solid fa-brain"></i>
+            AI Assistant
+        
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="settings.html">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+        <a href="login.html" class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT  -->
+
+<main class="dashboard-main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="dashboard-topbar">
+
+        <button class="sidebar-toggle" id="sidebarToggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+
+        <div class="dashboard-search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="dashboardSearch"
+                placeholder="Search students, courses, teachers...">
+
+        </div>
+
+
+        <div class="topbar-actions">
+
+            <button class="icon-btn">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-dot"></span>
+            </button>
+
+            <div class="top-profile">
+
+                <div class="top-avatar">
+                    A
+                </div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <span>Institute Admin</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD CONTENT -->
+
+    <section class="dashboard-content">
+
+
+        <!-- WELCOME -->
+
+        <div class="welcome-section">
+
+            <div>
+
+                <span class="section-tag">
+                    INSTITUTE OVERVIEW
+                </span>
+
+                <h1>
+                    Good Morning, Admin 👋
+                </h1>
+
+                <p>
+                    Here's what's happening with your institute today.
+                </p>
+
+            </div>
+
+            <div class="date-box">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span id="currentDate">
+                    Today
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- STAT CARDS -->
+
+        <div class="dashboard-stats">
+
+
+            <div class="dashboard-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="dashboard-stat-icon purple">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+
+                    <span class="growth positive">
+                        +12.5%
+                    </span>
+
+                </div>
+
+                <p>Total Students</p>
+
+                <h2>2,450</h2>
+
+                <span class="stat-info">
+                    Compared to last month
+                </span>
+
+            </div>
+
+
+            <div class="dashboard-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="dashboard-stat-icon blue">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+
+                    <span class="growth positive">
+                        +8.2%
+                    </span>
+
+                </div>
+
+                <p>Total Teachers</p>
+
+                <h2>128</h2>
+
+                <span class="stat-info">
+                    6 new this month
+                </span>
+
+            </div>
+
+
+            <div class="dashboard-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="dashboard-stat-icon green">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+
+                    <span class="growth positive">
+                        +5.4%
+                    </span>
+
+                </div>
+
+                <p>Active Courses</p>
+
+                <h2>64</h2>
+
+                <span class="stat-info">
+                    8 courses added
+                </span>
+
+            </div>
+
+
+            <div class="dashboard-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="dashboard-stat-icon orange">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+
+                    <span class="growth positive">
+                        +15.8%
+                    </span>
+
+                </div>
+
+                <p>Monthly Revenue</p>
+
+                <h2>₹8.45L</h2>
+
+                <span class="stat-info">
+                    Compared to last month
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- CHART ROW -->
+
+        <div class="dashboard-grid">
+
+
+            <!-- STUDENT CHART -->
+
+            <div class="dashboard-panel large-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>Student Enrollment</h3>
+
+                        <p>
+                            Student enrollment overview
+                        </p>
+
+                    </div>
+
+                    <select id="chartFilter">
+
+                        <option>This Year</option>
+                        <option>Last Year</option>
+                        <option>Last 6 Months</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="line-chart">
+
+                    <div class="chart-y-axis">
+
+                        <span>2500</span>
+                        <span>2000</span>
+                        <span>1500</span>
+                        <span>1000</span>
+                        <span>500</span>
+                        <span>0</span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+
+                        <div class="chart-bars">
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 38%;"></div>
+                                <span>Jan</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 48%;"></div>
+                                <span>Feb</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 44%;"></div>
+                                <span>Mar</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 58%;"></div>
+                                <span>Apr</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 62%;"></div>
+                                <span>May</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 70%;"></div>
+                                <span>Jun</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 77%;"></div>
+                                <span>Jul</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 84%;"></div>
+                                <span>Aug</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 72%;"></div>
+                                <span>Sep</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 88%;"></div>
+                                <span>Oct</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 91%;"></div>
+                                <span>Nov</span>
+                            </div>
+
+                            <div class="chart-column">
+                                <div class="chart-bar" style="height: 95%;"></div>
+                                <span>Dec</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ATTENDANCE -->
+
+            <div class="dashboard-panel attendance-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h3>Today's Attendance</h3>
+                        <p>Student attendance</p>
+                    </div>
+
+                    <a href="attendance.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="attendance-circle">
+
+                    <div class="circle-inner">
+                        <strong>86%</strong>
+                        <span>Present</span>
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-details">
+
+                    <div>
+                        <span class="legend present"></span>
+                        <span>Present</span>
+                        <strong>2,107</strong>
+                    </div>
+
+                    <div>
+                        <span class="legend absent"></span>
+                        <span>Absent</span>
+                        <strong>343</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECOND ROW -->
+
+        <div class="dashboard-grid second-grid">
+
+
+            <!-- RECENT STUDENTS -->
+
+            <div class="dashboard-panel large-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>Recent Students</h3>
+
+                        <p>
+                            Latest student registrations
+                        </p>
+
+                    </div>
+
+                    <a href="students.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="student-table">
+
+                    <div class="table-head">
+
+                        <span>Student</span>
+                        <span>Course</span>
+                        <span>Batch</span>
+                        <span>Status</span>
+
+                    </div>
+
+
+                    <div class="table-row">
+
+                        <div class="student-name">
+
+                            <div class="student-avatar">
+                                RS
+                            </div>
+
+                            <div>
+                                <strong>Rahul Sharma</strong>
+                                <small>rahul@example.com</small>
+                            </div>
+
+                        </div>
+
+                        <span>JEE Advanced</span>
+
+                        <span>Batch A1</span>
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="table-row">
+
+                        <div class="student-name">
+
+                            <div class="student-avatar">
+                                AP
+                            </div>
+
+                            <div>
+                                <strong>Ananya Patel</strong>
+                                <small>ananya@example.com</small>
+                            </div>
+
+                        </div>
+
+                        <span>NEET Preparation</span>
+
+                        <span>Batch N2</span>
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="table-row">
+
+                        <div class="student-name">
+
+                            <div class="student-avatar">
+                                VK
+                            </div>
+
+                            <div>
+                                <strong>Vikas Kumar</strong>
+                                <small>vikas@example.com</small>
+                            </div>
+
+                        </div>
+
+                        <span>Mathematics</span>
+
+                        <span>Batch M3</span>
+
+                        <span class="status pending-status">
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="table-row">
+
+                        <div class="student-name">
+
+                            <div class="student-avatar">
+                                PS
+                            </div>
+
+                            <div>
+                                <strong>Priya Singh</strong>
+                                <small>priya@example.com</small>
+                            </div>
+
+                        </div>
+
+                        <span>UPSC Foundation</span>
+
+                        <span>Batch U1</span>
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- UPCOMING CLASSES -->
+
+            <div class="dashboard-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>Upcoming Classes</h3>
+
+                        <p>
+                            Today's schedule
+                        </p>
+
+                    </div>
+
+                    <a href="live-classes.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="class-list">
+
+                    <div class="class-item">
+
+                        <div class="class-time">
+                            09:00
+                            <small>AM</small>
+                        </div>
+
+                        <div class="class-info">
+
+                            <strong>Physics</strong>
+
+                            <span>
+                                <i class="fa-solid fa-user"></i>
+                                Dr. Amit Kumar
+                            </span>
+
+                        </div>
+
+                        <span class="class-type online">
+                            Online
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-item">
+
+                        <div class="class-time">
+                            11:30
+                            <small>AM</small>
+                        </div>
+
+                        <div class="class-info">
+
+                            <strong>Mathematics</strong>
+
+                            <span>
+                                <i class="fa-solid fa-user"></i>
+                                Priya Sharma
+                            </span>
+
+                        </div>
+
+                        <span class="class-type online">
+                            Online
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-item">
+
+                        <div class="class-time">
+                            02:00
+                            <small>PM</small>
+                        </div>
+
+                        <div class="class-info">
+
+                            <strong>Chemistry</strong>
+
+                            <span>
+                                <i class="fa-solid fa-user"></i>
+                                Rahul Verma
+                            </span>
+
+                        </div>
+
+                        <span class="class-type offline">
+                            Offline
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-item">
+
+                        <div class="class-time">
+                            05:00
+                            <small>PM</small>
+                        </div>
+
+                        <div class="class-info">
+
+                            <strong>English</strong>
+
+                            <span>
+                                <i class="fa-solid fa-user"></i>
+                                Neha Singh
+                            </span>
+
+                        </div>
+
+                        <span class="class-type online">
+                            Online
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="quick-actions">
+
+            <div>
+
+                <h3>Quick Actions</h3>
+
+                <p>
+                    Frequently used institute functions
+                </p>
+
+            </div>
+
+
+            <div class="action-buttons">
+
+                <a href="students.html">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Add Student
+                </a>
+
+                <a href="teachers.html">
+                    <i class="fa-solid fa-user-tie"></i>
+                    Add Teacher
+                </a>
+
+                <a href="courses.html">
+                    <i class="fa-solid fa-book-medical"></i>
+                    Create Course
+                </a>
+
+                <a href="live-classes.html">
+                    <i class="fa-solid fa-video"></i>
+                    Schedule Class
+                </a>
+
+                <a href="assignments.html">
+                    <i class="fa-solid fa-file-circle-plus"></i>
+                    Assignment
+                </a>
+
+                <a href="reports.html">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    Generate Report
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

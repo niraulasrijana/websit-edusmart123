@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | EduSmart</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!--  SIDEBAR  -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="admin-profile">
+            <div class="profile-circle">AU</div>
+
+            <div>
+                <strong>Admin User</strong>
+                <small>Administrator</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fas fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fas fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fas fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fas fa-users-cog"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="reports.html" class="active">
+                <i class="fas fa-chart-bar"></i>
+                <span>Reports</span>
+            </a>
+            
+            <a href="help.html" class="active">
+                <i class="fas fa-question-circle"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!--  MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text"
+                       id="reportSearch"
+                       placeholder="Search reports...">
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification" id="notification">
+                    <i class="far fa-bell"></i>
+                    <span>3</span>
+                </button>
+
+                <div class="top-profile">
+                    <div class="profile-circle">AU</div>
+
+                    <div>
+                        <strong>Admin User</strong>
+                        <small>Administrator</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!--  PAGE CONTENT  -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Reports & Analytics</h1>
+
+                    <p>
+                        View institute performance, student progress and academic reports.
+                    </p>
+                </div>
+
+                <button class="primary-btn" id="exportReport">
+                    <i class="fas fa-download"></i>
+                    Export Report
+                </button>
+
+            </div>
+
+
+            <!--  STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Students</span>
+                        <h2>2,458</h2>
+                        <small class="positive">
+                            <i class="fas fa-arrow-up"></i>
+                            8.5% this month
+                        </small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Attendance Rate</span>
+                        <h2>91.4%</h2>
+                        <small class="positive">
+                            <i class="fas fa-arrow-up"></i>
+                            2.3% this month
+                        </small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+
+                    <div>
+                        <span>Avg. Performance</span>
+                        <h2>78.6%</h2>
+                        <small class="positive">
+                            <i class="fas fa-arrow-up"></i>
+                            4.1% this month
+                        </small>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+
+                    <div>
+                        <span>Reports Generated</span>
+                        <h2>126</h2>
+                        <small>
+                            This academic year
+                        </small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!--  TABS  -->
+            <div class="tabs">
+
+                <button class="tab-btn active" data-tab="overview">
+                    Overview
+                </button>
+
+                <button class="tab-btn" data-tab="students">
+                    Student Reports
+                </button>
+
+                <button class="tab-btn" data-tab="attendance">
+                    Attendance
+                </button>
+
+                <button class="tab-btn" data-tab="performance">
+                    Performance
+                </button>
+
+            </div>
+
+
+            <!--  OVERVIEW  -->
+            <div class="tab-content active" id="overview">
+
+                <div class="content-grid">
+
+                    <div class="panel performance-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Student Performance</h3>
+                                <p>Monthly academic performance</p>
+                            </div>
+
+                            <select id="performancePeriod">
+                                <option>2026-27</option>
+                                <option>2025-26</option>
+                            </select>
+                        </div>
+
+                        <div class="chart">
+
+                            <div class="chart-item">
+                                <span>Jan</span>
+                                <div class="bar">
+                                    <div style="height:58%"></div>
+                                </div>
+                                <strong>68%</strong>
+                            </div>
+
+                            <div class="chart-item">
+                                <span>Feb</span>
+                                <div class="bar">
+                                    <div style="height:65%"></div>
+                                </div>
+                                <strong>72%</strong>
+                            </div>
+
+                            <div class="chart-item">
+                                <span>Mar</span>
+                                <div class="bar">
+                                    <div style="height:72%"></div>
+                                </div>
+                                <strong>75%</strong>
+                            </div>
+
+                            <div class="chart-item">
+                                <span>Apr</span>
+                                <div class="bar">
+                                    <div style="height:76%"></div>
+                                </div>
+                                <strong>78%</strong>
+                            </div>
+
+                            <div class="chart-item">
+                                <span>May</span>
+                                <div class="bar">
+                                    <div style="height:82%"></div>
+                                </div>
+                                <strong>81%</strong>
+                            </div>
+
+                            <div class="chart-item">
+                                <span>Jun</span>
+                                <div class="bar">
+                                    <div style="height:88%"></div>
+                                </div>
+                                <strong>86%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Attendance Overview</h3>
+                                <p>Current academic session</p>
+                            </div>
+                        </div>
+
+                        <div class="attendance-circle">
+                            <div>
+                                <strong>91.4%</strong>
+                                <span>Overall</span>
+                            </div>
+                        </div>
+
+                        <div class="attendance-info">
+
+                            <div>
+                                <span class="dot present"></span>
+                                <span>Present</span>
+                                <strong>91.4%</strong>
+                            </div>
+
+                            <div>
+                                <span class="dot absent"></span>
+                                <span>Absent</span>
+                                <strong>6.2%</strong>
+                            </div>
+
+                            <div>
+                                <span class="dot leave"></span>
+                                <span>Leave</span>
+                                <strong>2.4%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REPORT CARDS -->
+                <div class="section-title">
+                    <div>
+                        <h3>Quick Reports</h3>
+                        <p>Generate commonly used institute reports</p>
+                    </div>
+                </div>
+
+
+                <div class="report-grid">
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+
+                        <div>
+                            <h4>Student Report</h4>
+                            <p>View complete student information.</p>
+                        </div>
+
+                        <button onclick="generateReport('Student')">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+
+                        <div>
+                            <h4>Attendance Report</h4>
+                            <p>Check student attendance records.</p>
+                        </div>
+
+                        <button onclick="generateReport('Attendance')">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+
+                        <div>
+                            <h4>Performance Report</h4>
+                            <p>Analyze academic performance.</p>
+                        </div>
+
+                        <button onclick="generateReport('Performance')">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+
+                        <div>
+                            <h4>Batch Report</h4>
+                            <p>View batch-wise student details.</p>
+                        </div>
+
+                        <button onclick="generateReport('Batch')">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!--  STUDENT REPORT  -->
+            <div class="tab-content" id="students">
+
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h3>Student Reports</h3>
+                            <p>Student-wise academic information</p>
+                        </div>
+
+                        <button class="outline-btn">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </button>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Batch</th>
+                                    <th>Attendance</th>
+                                    <th>Performance</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Rahul Sharma</td>
+                                    <td>JEE Advanced</td>
+                                    <td>94%</td>
+                                    <td>87%</td>
+                                    <td>
+                                        <span class="status active">Excellent</span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewReport('Rahul Sharma')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Ananya Patel</td>
+                                    <td>NEET 2026</td>
+                                    <td>91%</td>
+                                    <td>82%</td>
+                                    <td>
+                                        <span class="status active">Good</span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewReport('Ananya Patel')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Vikash Kumar</td>
+                                    <td>JEE Main</td>
+                                    <td>86%</td>
+                                    <td>76%</td>
+                                    <td>
+                                        <span class="status warning">Average</span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn"
+                                            onclick="viewReport('Vikash Kumar')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ATTENDANCE -->
+            <div class="tab-content" id="attendance">
+
+                <div class="attendance-grid">
+
+                    <div class="panel attendance-card">
+                        <h3>Overall Attendance</h3>
+
+                        <div class="big-number">91.4%</div>
+
+                        <div class="progress">
+                            <div style="width:91.4%"></div>
+                        </div>
+
+                        <p>2,247 students have satisfactory attendance.</p>
+                    </div>
+
+
+                    <div class="panel attendance-card">
+                        <h3>Good Attendance</h3>
+
+                        <div class="big-number">78%</div>
+
+                        <div class="progress">
+                            <div style="width:78%"></div>
+                        </div>
+
+                        <p>Students with attendance above 85%.</p>
+                    </div>
+
+
+                    <div class="panel attendance-card">
+                        <h3>Low Attendance</h3>
+
+                        <div class="big-number">6.2%</div>
+
+                        <div class="progress low">
+                            <div style="width:6.2%"></div>
+                        </div>
+
+                        <p>Students requiring attendance attention.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!--  PERFORMANCE  -->
+            <div class="tab-content" id="performance">
+
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h3>Academic Performance</h3>
+                            <p>Subject-wise performance summary</p>
+                        </div>
+                    </div>
+
+                    <div class="performance-list">
+
+                        <div class="performance-row">
+                            <span>Mathematics</span>
+
+                            <div class="progress">
+                                <div style="width:84%"></div>
+                            </div>
+
+                            <strong>84%</strong>
+                        </div>
+
+
+                        <div class="performance-row">
+                            <span>Physics</span>
+
+                            <div class="progress">
+                                <div style="width:78%"></div>
+                            </div>
+
+                            <strong>78%</strong>
+                        </div>
+
+
+                        <div class="performance-row">
+                            <span>Chemistry</span>
+
+                            <div class="progress">
+                                <div style="width:81%"></div>
+                            </div>
+
+                            <strong>81%</strong>
+                        </div>
+
+
+                        <div class="performance-row">
+                            <span>Biology</span>
+
+                            <div class="progress">
+                                <div style="width:86%"></div>
+                            </div>
+
+                            <strong>86%</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

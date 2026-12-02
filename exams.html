@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exams & Results | EduSmart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo-area">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="profile-box">
+
+            <div class="avatar">AU</div>
+
+            <div>
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>Teachers</span>
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book"></i>
+                <span>Courses</span>
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Batches</span>
+            </a>
+
+            <a href="academics.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Academics</span>
+            </a>
+
+            <a href="management.html">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Management</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="fees.html">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <span>Fees & Payments</span>
+            </a>
+
+            <a href="attendance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Assignments</span>
+            </a>
+
+            <a href="exams.html" class="active">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Exams & Results</span>
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+                <small>18</small>
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="globalSearch"
+                    placeholder="Search exams or results...">
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn" id="notificationBtn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span>3</span>
+
+                </button>
+
+                <div class="admin-info">
+
+                    <div class="top-avatar">
+                        AU
+                    </div>
+
+                    <div>
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE -->
+        <section class="page-content">
+
+            <!-- HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <h1>Exams & Results</h1>
+
+                    <p>
+                        Manage examinations, schedules and student results.
+                    </p>
+                </div>
+
+                <button class="primary-btn" id="createExamBtn">
+                    <i class="fa-solid fa-plus"></i>
+                    Create Exam
+                </button>
+
+            </div>
+
+
+            <!-- STATS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+
+                    <div>
+                        <span>Total Exams</span>
+                        <h2>24</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <span>Completed</span>
+                        <h2>18</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+
+                    <div>
+                        <span>Upcoming Exams</span>
+                        <h2>6</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+
+                    <div>
+                        <span>Results Published</span>
+                        <h2>16</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TABS -->
+            <div class="tabs-card">
+
+                <button class="tab active" data-tab="exams">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    Exams
+                </button>
+
+                <button class="tab" data-tab="results">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Results
+                </button>
+
+                <button class="tab" data-tab="performance">
+                    <i class="fa-solid fa-ranking-star"></i>
+                    Performance
+                </button>
+
+            </div>
+
+
+            <!-- EXAMS TAB -->
+            <div class="tab-content active" id="examsTab">
+
+                <div class="filter-card">
+
+                    <div class="filter-group">
+
+                        <label>Search Exam</label>
+
+                        <div class="input-search">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input
+                                type="text"
+                                id="examSearch"
+                                placeholder="Search exam...">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label>Course</label>
+
+                        <select id="courseFilter">
+
+                            <option value="all">All Courses</option>
+                            <option value="jee">JEE Preparation</option>
+                            <option value="neet">NEET Preparation</option>
+                            <option value="upsc">UPSC Foundation</option>
+                            <option value="banking">Banking</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label>Status</label>
+
+                        <select id="statusFilter">
+
+                            <option value="all">All Status</option>
+                            <option value="upcoming">Upcoming</option>
+                            <option value="completed">Completed</option>
+                            <option value="result">Result Published</option>
+
+                        </select>
+
+                    </div>
+
+                    <button class="filter-btn" id="applyFilterBtn">
+                        <i class="fa-solid fa-filter"></i>
+                        Apply
+                    </button>
+
+                </div>
+
+
+                <div class="table-card">
+
+                    <div class="table-header">
+
+                        <div>
+                            <h3>Examination Schedule</h3>
+                            <p>Upcoming and completed examinations</p>
+                        </div>
+
+                        <button class="export-btn" id="exportExamBtn">
+                            <i class="fa-solid fa-download"></i>
+                            Export
+                        </button>
+
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table id="examTable">
+
+                            <thead>
+
+                            <tr>
+                                <th>Exam Name</th>
+                                <th>Course</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Students</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                            <tr>
+
+                                <td>
+                                    <div class="exam-name">
+
+                                        <div class="exam-icon blue-bg">
+                                            <i class="fa-solid fa-calculator"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>JEE Mock Test - 01</strong>
+                                            <span>EXM-001</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>JEE Preparation</td>
+                                <td>03 Dec 2026</td>
+                                <td>10:00 AM</td>
+                                <td>180</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                        onclick="viewExam('JEE Mock Test - 01')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    <div class="exam-name">
+
+                                        <div class="exam-icon green-bg">
+                                            <i class="fa-solid fa-dna"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Biology Practice Test</strong>
+                                            <span>EXM-002</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>NEET Preparation</td>
+                                <td>05 Dec 2026</td>
+                                <td>09:00 AM</td>
+                                <td>210</td>
+
+                                <td>
+                                    <span class="status upcoming">
+                                        Upcoming
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                        onclick="viewExam('Biology Practice Test')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    <div class="exam-name">
+
+                                        <div class="exam-icon purple-bg">
+                                            <i class="fa-solid fa-landmark"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Indian Polity Test</strong>
+                                            <span>EXM-003</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>UPSC Foundation</td>
+                                <td>25 Nov 2026</td>
+                                <td>11:00 AM</td>
+                                <td>125</td>
+
+                                <td>
+                                    <span class="status completed">
+                                        Completed
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                        onclick="viewExam('Indian Polity Test')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    <div class="exam-name">
+
+                                        <div class="exam-icon orange-bg">
+                                            <i class="fa-solid fa-percent"></i>
+                                        </div>
+
+                                        <div>
+                                            <strong>Quantitative Aptitude</strong>
+                                            <span>EXM-004</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>Banking</td>
+                                <td>20 Nov 2026</td>
+                                <td>02:00 PM</td>
+                                <td>95</td>
+
+                                <td>
+                                    <span class="status result">
+                                        Result Published
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-btn"
+                                        onclick="viewExam('Quantitative Aptitude')">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RESULTS TAB -->
+            <div class="tab-content" id="resultsTab">
+
+                <div class="result-layout">
+
+                    <div class="table-card">
+
+                        <div class="table-header">
+
+                            <div>
+                                <h3>Student Results</h3>
+                                <p>Recently published examination results</p>
+                            </div>
+
+                            <button class="export-btn" id="exportResultBtn">
+                                <i class="fa-solid fa-download"></i>
+                                Export
+                            </button>
+
+                        </div>
+
+
+                        <div class="table-wrapper">
+
+                            <table>
+
+                                <thead>
+
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Exam</th>
+                                    <th>Marks</th>
+                                    <th>Percentage</th>
+                                    <th>Grade</th>
+                                    <th>Result</th>
+                                </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                <tr>
+
+                                    <td>
+                                        <strong>Rahul Sharma</strong>
+                                    </td>
+
+                                    <td>JEE Mock Test</td>
+                                    <td>86 / 100</td>
+                                    <td>86%</td>
+
+                                    <td>
+                                        <span class="grade a">
+                                            A
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <span class="pass">
+                                            Passed
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <strong>Ananya Patel</strong>
+                                    </td>
+
+                                    <td>NEET Biology</td>
+                                    <td>92 / 100</td>
+                                    <td>92%</td>
+
+                                    <td>
+                                        <span class="grade aplus">
+                                            A+
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <span class="pass">
+                                            Passed
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <strong>Vikash Kumar</strong>
+                                    </td>
+
+                                    <td>Indian Polity</td>
+                                    <td>74 / 100</td>
+                                    <td>74%</td>
+
+                                    <td>
+                                        <span class="grade b">
+                                            B
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <span class="pass">
+                                            Passed
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <strong>Priya Mehta</strong>
+                                    </td>
+
+                                    <td>Banking Aptitude</td>
+                                    <td>58 / 100</td>
+                                    <td>58%</td>
+
+                                    <td>
+                                        <span class="grade c">
+                                            C
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <span class="pass">
+                                            Passed
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PERFORMANCE TAB -->
+            <div class="tab-content" id="performanceTab">
+
+                <div class="performance-grid">
+
+                    <div class="performance-card">
+
+                        <div class="performance-header">
+                            <div>
+                                <h3>Average Performance</h3>
+                                <p>Overall student performance</p>
+                            </div>
+
+                            <strong>78.6%</strong>
+                        </div>
+
+                        <div class="large-progress">
+                            <div style="width: 78.6%;"></div>
+                        </div>
+
+                        <div class="performance-stats">
+
+                            <div>
+                                <span>Excellent</span>
+                                <strong>32%</strong>
+                            </div>
+
+                            <div>
+                                <span>Good</span>
+                                <strong>46%</strong>
+                            </div>
+
+                            <div>
+                                <span>Needs Improvement</span>
+                                <strong>22%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="performance-card">
+
+                        <h3>Course Performance</h3>
+
+                        <div class="course-progress">
+
+                            <div class="course-row">
+                                <span>JEE</span>
+                                <strong>84%</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div style="width:84%;"></div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="course-progress">
+
+                            <div class="course-row">
+                                <span>NEET</span>
+                                <strong>81%</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div style="width:81%;"></div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="course-progress">
+
+                            <div class="course-row">
+                                <span>UPSC</span>
+                                <strong>76%</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div style="width:76%;"></div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="course-progress">
+
+                            <div class="course-row">
+                                <span>Banking</span>
+                                <strong>73%</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div style="width:73%;"></div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CREATE EXAM MODAL -->
+
+<div class="modal" id="examModal">
+
+    <div class="modal-box">
+
+        <button class="close-btn" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Create Examination</h2>
+
+        <p>Add a new examination schedule.</p>
+
+        <form id="examForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>Exam Name</label>
+
+                    <input
+                        type="text"
+                        id="examName"
+                        placeholder="Enter exam name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Course</label>
+
+                    <select id="examCourse" required>
+
+                        <option value="">Select Course</option>
+                        <option>JEE Preparation</option>
+                        <option>NEET Preparation</option>
+                        <option>UPSC Foundation</option>
+                        <option>Banking</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>Exam Date</label>
+
+                    <input
+                        type="date"
+                        id="examDate"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Exam Time</label>
+
+                    <input
+                        type="time"
+                        id="examTime"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Total Students</label>
+
+                <input
+                    type="number"
+                    id="totalStudents"
+                    min="1"
+                    placeholder="Enter student count"
+                    required>
+
+            </div>
+
+
+            <button type="submit" class="primary-btn full-btn">
+                <i class="fa-solid fa-plus"></i>
+                Create Exam
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
